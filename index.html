@@ -4,150 +4,254 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>B'deshi Emerging Research Lab | AI, Mobility and Transportation Research</title>
-<meta name="description" content="B'deshi Emerging Research Lab (BERL) is an independent nonprofit research group founded in 2023. We study intelligent transportation systems, road safety and sustainable mobility with machine learning, explainable AI and large language models.">
+<meta name="description" content="B'deshi Emerging Research Lab (BERL) is an independent nonprofit research group founded in September 2023. We study road safety, public transport, travel behaviour and sustainable mobility with machine learning, explainable AI and large language models.">
 <meta property="og:title" content="B'deshi Emerging Research Lab">
 <meta property="og:description" content="Independent nonprofit research on AI, mobility and transportation.">
 <meta property="og:image" content="https://bdeshilab.github.io/logo.png">
 <meta property="og:url" content="https://bdeshilab.github.io">
+<meta name="theme-color" content="#0b2545">
 <link rel="icon" type="image/png" href="mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ResearchOrganization","name":"B'deshi Emerging Research Lab","alternateName":["BERL","B'deshi Research Lab"],"url":"https://bdeshilab.github.io","logo":"https://bdeshilab.github.io/logo.png","foundingDate":"2023","nonprofitStatus":"Nonprofit","founder":{"@type":"Person","name":"Mahbub Hassan","jobTitle":"Founder and Principal Researcher","sameAs":["https://orcid.org/0009-0006-1956-8159","https://scholar.google.com/citations?user=PGwRExQAAAAJ","https://mahbubchula.github.io/mahbub/"]},"email":"mahbub.hassan@ieee.org","address":{"@type":"PostalAddress","postalCode":"5800","addressLocality":"Bogura","addressCountry":"BD"},"sameAs":["https://www.linkedin.com/company/103735418/","https://github.com/bdeshilab"],"knowsAbout":["Intelligent transportation systems","Road safety","Sustainable mobility","Public transport","Machine learning","Explainable AI","Large language models","Traffic simulation"]}
+{"@context":"https://schema.org","@type":"ResearchOrganization","name":"B'deshi Emerging Research Lab","alternateName":["BERL","B'deshi Research Lab"],"url":"https://bdeshilab.github.io","logo":"https://bdeshilab.github.io/logo.png","foundingDate":"2023-09","nonprofitStatus":"Nonprofit","founder":{"@type":"Person","name":"Mahbub Hassan","jobTitle":"Founder and Principal Researcher","sameAs":["https://orcid.org/0009-0006-1956-8159","https://scholar.google.com/citations?user=PGwRExQAAAAJ","https://mahbubchula.github.io/mahbub/"]},"email":"mahbub.hassan@ieee.org","address":{"@type":"PostalAddress","postalCode":"5800","addressLocality":"Bogura","addressCountry":"BD"},"sameAs":["https://www.linkedin.com/company/103735418/","https://github.com/bdeshilab"],"knowsAbout":["Intelligent transportation systems","Road safety","Sustainable mobility","Public transport","Machine learning","Explainable AI","Large language models","Traffic simulation"]}
 </script>
 <style>
-:root{--navy:#0b2545;--navy2:#061830;--orange:#f97316;--orange2:#ff8a1f;--ink:#1c2533;--muted:#5b6678;--line:#e4e8ef;--bg:#f6f8fb}
+:root{--navy:#0b2545;--navy2:#061830;--navy3:#13315c;--orange:#f97316;--orange2:#ff8a1f;--peach:#fff4ea;--ink:#16202e;--muted:#5d6b7e;--line:#e6eaf0;--bg:#f5f7fa;--r:18px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:16px}
-a{color:var(--navy);text-decoration:none}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--navy);text-decoration:none;transition:color .2s}
 a:hover{color:var(--orange)}
-.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-/* nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav img{height:44px;display:block}
-.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
-.nav ul a{font-weight:500;font-size:.95rem;color:var(--ink)}
-.nav ul a:hover{color:var(--orange)}
-.nav .cta{background:var(--orange);color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:600}
-.nav .cta:hover{background:var(--navy)}
-.burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--navy);cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+/* progress + nav */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--orange),var(--orange2));z-index:100}
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:.3s}
+.nav.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(11,37,69,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav img{height:46px}
+.nav ul{list-style:none;display:flex;align-items:center;gap:4px;margin:0;padding:0}
+.nav ul a{font-weight:600;font-size:.92rem;color:var(--ink);padding:8px 13px;border-radius:999px}
+.nav ul a:hover,.nav ul a.act{background:var(--bg);color:var(--navy)}
+.nav .cta{background:var(--navy);color:#fff!important;margin-left:8px}
+.nav .cta:hover{background:var(--orange)!important}
+.burger{display:none;background:none;border:0;font-size:1.7rem;color:var(--navy);cursor:pointer}
 /* hero */
-.hero{background:radial-gradient(1200px 500px at 85% 10%,rgba(249,115,22,.22),transparent 60%),linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:96px 0 110px;position:relative;overflow:hidden}
-.hero .road{position:absolute;right:-120px;bottom:-140px;width:620px;height:620px;border-radius:50%;border:38px solid rgba(255,255,255,.05);box-shadow:inset 0 0 0 2px rgba(255,255,255,.04)}
-.hero .road:after{content:"";position:absolute;inset:-38px;border-radius:50%;border:3px dashed rgba(249,115,22,.35)}
-.eyebrow{display:inline-block;color:var(--orange2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;margin-bottom:18px}
-.hero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.12;margin:0 0 20px;font-weight:800;max-width:760px}
-.hero h1 span{color:var(--orange2)}
-.hero p.lead{font-size:1.15rem;color:#d5deec;max-width:640px;margin:0 0 34px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;transition:.2s}
-.btn.primary{background:var(--orange);color:#fff}
-.btn.primary:hover{background:#fff;color:var(--navy)}
-.btn.ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
-.btn.ghost:hover{border-color:var(--orange2);color:var(--orange2)}
+.hero{position:relative;background:var(--navy2);color:#fff;overflow:hidden;padding:84px 0 120px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 480px at 90% -10%,rgba(249,115,22,.28),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(30,90,160,.45),transparent 60%)}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:7px 14px 7px 8px;border-radius:999px;font-size:.82rem;color:#dbe4f1;margin-bottom:24px}
+.pill i{font-style:normal;background:var(--orange);color:#fff;border-radius:999px;padding:2px 10px;font-weight:700;font-size:.72rem;letter-spacing:.05em}
+.hero h1{font-size:clamp(2.3rem,4.8vw,3.9rem);line-height:1.06;margin:0 0 22px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--orange),#ffb36b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.14rem;color:#c9d5e6;max-width:560px;margin:0 0 34px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:.95rem;transition:.25s;border:1.5px solid transparent;cursor:pointer}
+.btn.pri{background:var(--orange);color:#fff;box-shadow:0 10px 28px rgba(249,115,22,.35)}
+.btn.pri:hover{transform:translateY(-2px);color:#fff;box-shadow:0 14px 34px rgba(249,115,22,.45)}
+.btn.gh{border-color:rgba(255,255,255,.35);color:#fff}
+.btn.gh:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.btn.out{border-color:var(--navy);color:var(--navy)}
+.btn.out:hover{background:var(--navy);color:#fff}
+.showcase{position:relative}
+.frame{position:relative;background:#fff;border-radius:22px;padding:14px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:rotate(1.2deg)}
+.frame .stage{position:relative;aspect-ratio:1.18;overflow:hidden;border-radius:12px;background:#fff}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .9s}
+.frame img.on{opacity:1}
+.frame .cap{display:flex;justify-content:space-between;align-items:center;padding:12px 6px 2px;color:var(--navy);font-size:.82rem;font-weight:700}
+.dots{display:flex;gap:6px}.dots b{width:8px;height:8px;border-radius:50%;background:var(--line);transition:.3s}.dots b.on{background:var(--orange);width:22px;border-radius:6px}
+.float{position:absolute;background:#fff;color:var(--navy);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.3);font-size:.8rem;font-weight:600;display:flex;align-items:center;gap:10px}
+.float b{font-size:1.4rem;color:var(--orange);font-weight:800;line-height:1}
+.f1{left:-34px;bottom:46px}.f2{right:-20px;top:-22px}
 /* stats */
-.stats{margin-top:-58px;position:relative;z-index:5}
-.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(11,37,69,.14);overflow:hidden}
-.stat{padding:28px 20px;text-align:center;border-right:1px solid var(--line)}
+.stats{margin-top:-62px;position:relative;z-index:5}
+.stats .grid{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-radius:20px;box-shadow:0 22px 60px rgba(11,37,69,.14);overflow:hidden;border:1px solid var(--line)}
+.stat{padding:26px 16px;text-align:center;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
 .stat b{display:block;font-size:2.2rem;font-weight:800;color:var(--navy);line-height:1.1}
 .stat b i{font-style:normal;color:var(--orange)}
-.stat span{color:var(--muted);font-size:.9rem}
+.stat span{color:var(--muted);font-size:.86rem}
 /* sections */
-section{padding:92px 0}
-section.alt{background:var(--bg)}
-.head{max-width:720px;margin-bottom:46px}
-.head .eyebrow{color:var(--orange);margin-bottom:10px}
-.head h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0 0 12px;color:var(--navy);line-height:1.2;font-weight:800}
-.head p{color:var(--muted);margin:0;font-size:1.05rem}
-.two{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.pillars{display:grid;gap:16px}
-.pillar{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.pillar .n{flex:0 0 40px;height:40px;border-radius:10px;background:rgba(249,115,22,.12);color:var(--orange);display:grid;place-items:center;font-weight:800}
-.pillar h4{margin:0 0 2px;color:var(--navy)}
-.pillar p{margin:0;color:var(--muted);font-size:.94rem}
-/* cards */
+section{padding:100px 0}
+.alt{background:var(--bg)}
+.head{max-width:760px;margin-bottom:48px}
+.head.c{margin-left:auto;margin-right:auto;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--orange);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;margin-bottom:12px}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--orange)}
+.head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin:0 0 14px;color:var(--navy);line-height:1.15}
+.head p{color:var(--muted);margin:0;font-size:1.06rem}
+/* about */
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.about p{color:#3a4758;font-size:1.04rem}
+.quote{margin-top:26px;border-left:4px solid var(--orange);padding:6px 0 6px 20px;font-size:1.2rem;color:var(--navy);line-height:1.45}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.25s}
+.pillar:hover{border-color:transparent;box-shadow:0 18px 44px rgba(11,37,69,.12);transform:translateY(-3px)}
+.pillar .n{width:44px;height:44px;border-radius:12px;background:var(--peach);color:var(--orange);display:grid;place-items:center;margin-bottom:14px}
+.pillar .n svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pillar h4{margin:0 0 4px;color:var(--navy);font-size:1.02rem}
+.pillar p{margin:0;color:var(--muted);font-size:.9rem}
+/* highlights */
+.figgrid{columns:3 320px;column-gap:22px}
+.fig{break-inside:avoid;margin:0 0 22px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:zoom-in;transition:.3s}
+.fig:hover{box-shadow:0 22px 50px rgba(11,37,69,.16);transform:translateY(-4px)}
+.fimg{background:#fff;padding:12px;border-bottom:1px solid var(--line)}
+.fimg img{width:100%;height:auto;transition:transform .5s}
+.fig:hover .fimg img{transform:scale(1.03)}
+.fig figcaption{padding:16px 18px 18px}
+.ftag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);background:var(--peach);padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.fig b{display:block;color:var(--navy);font-size:1.02rem;margin-bottom:4px}
+.fig figcaption>span:last-child{color:var(--muted);font-size:.88rem}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(6,24,48,.94);z-index:200;display:none;align-items:center;justify-content:center;padding:30px;flex-direction:column}
+.lb.open{display:flex}
+.lb img{max-width:min(1200px,94vw);max-height:76vh;background:#fff;border-radius:10px;padding:10px}
+.lb .lt{color:#fff;text-align:center;max-width:760px;margin-top:18px}
+.lb .lt b{display:block;font-size:1.15rem}.lb .lt span{color:#b9c6d8;font-size:.92rem}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb button:hover{background:var(--orange)}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+/* research areas */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s;position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--navy),var(--orange));transform:scaleX(0);transform-origin:left;transition:.3s}
-.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(11,37,69,.12)}
-.card:hover:before{transform:scaleX(1)}
-.card .ic{width:52px;height:52px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;overflow:hidden;transition:.3s}
+.card:after{content:"";position:absolute;right:-60px;top:-60px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.14),transparent 70%);transition:.4s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(11,37,69,.13)}
+.card:hover:after{transform:scale(1.6)}
+.card .ic{width:54px;height:54px;border-radius:15px;background:linear-gradient(135deg,var(--navy),var(--navy3));display:grid;place-items:center;margin-bottom:18px}
 .card .ic svg{width:26px;height:26px;stroke:var(--orange2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.card h3{margin:0 0 8px;color:var(--navy);font-size:1.15rem}
-.card p{margin:0;color:var(--muted);font-size:.95rem}
-.tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:.75rem;background:var(--bg);border:1px solid var(--line);padding:3px 10px;border-radius:999px;color:var(--navy)}
-/* pubs */
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
-.filters button{border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:999px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--navy)}
-.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.pub{display:grid;grid-template-columns:70px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
-.pub .yr{font-weight:800;color:var(--orange);font-size:1.15rem}
-.pub h4{margin:0 0 4px;color:var(--navy);font-size:1.02rem;line-height:1.45}
-.pub .au{color:var(--muted);font-size:.9rem}
-.pub .ve{font-style:italic;font-size:.9rem;color:var(--ink)}
-.pub .badge{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);margin-left:8px}
-.more{margin-top:30px}
-/* network */
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.9rem}
-.chip small{display:block;color:var(--muted);font-size:.78rem}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.14rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.74rem;font-weight:600;background:var(--bg);border:1px solid var(--line);padding:3px 10px;border-radius:999px;color:var(--navy)}
+/* journals */
+.jwrap{background:var(--navy2);color:#fff;position:relative;overflow:hidden}
+.jwrap:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 100% 0,rgba(249,115,22,.22),transparent 60%)}
+.jwrap .wrap{position:relative}
+.jwrap .head h2{color:#fff}.jwrap .head p{color:#b9c6d8}
+.jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.jt{position:relative;border-radius:16px;padding:18px;min-height:190px;display:flex;flex-direction:column;overflow:hidden;transition:.3s;border:1px solid rgba(255,255,255,.1)}
+.jt:hover{transform:translateY(-4px) rotate(-.4deg)}
+.jt:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--orange)}
+.jt.v0{background:linear-gradient(160deg,#13315c,#0b2545)}
+.jt.v1{background:linear-gradient(160deg,#1d3f6e,#102a4d)}
+.jt.v2{background:linear-gradient(160deg,#173a63,#0a1f3a)}
+.jt.v3{background:linear-gradient(160deg,#21456f,#0e2747)}
+.jt-top{display:flex;justify-content:space-between;align-items:flex-start;padding-left:8px}
+.jt-ab{font-family:Fraunces,Georgia,serif;font-size:1.5rem;color:var(--orange2);letter-spacing:.02em}
+.jt-n{font-size:1.7rem;font-weight:800;line-height:1;text-align:right}
+.jt-n small{display:block;font-size:.66rem;font-weight:600;color:#9fb0c8;text-transform:uppercase;letter-spacing:.08em;margin-top:3px}
+.jt-name{margin-top:auto;padding-left:8px;font-weight:700;font-size:.95rem;line-height:1.35}
+.jt-pub{padding-left:8px;color:#9fb0c8;font-size:.78rem;margin-top:4px}
+/* publications */
+.ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;background:var(--bg);padding:5px;border-radius:999px;border:1px solid var(--line)}
+.seg button{border:0;background:transparent;padding:8px 15px;border-radius:999px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--muted)}
+.seg button.on{background:#fff;color:var(--navy);box-shadow:0 2px 8px rgba(11,37,69,.12)}
+#psearch{flex:1;min-width:240px;border:1px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%235d6b7e' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M13 13l4 4'/%3E%3C/svg%3E") 16px center no-repeat;border-radius:999px;padding:11px 18px 11px 44px;font:inherit;font-size:.92rem;outline:none}
+#psearch:focus{border-color:var(--orange)}
+.pcount{color:var(--muted);font-size:.88rem;margin:10px 0 6px}
+.pub{display:grid;grid-template-columns:110px 1fr auto;gap:20px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:#fff;transition:.2s;align-items:start}
+.pub:hover{border-color:#f6c39b;box-shadow:0 10px 28px rgba(11,37,69,.07)}
+.pub.hide{display:none}
+.pmeta{display:flex;flex-direction:column;gap:6px}
+.yr{font-weight:800;color:var(--navy);font-size:1.2rem;line-height:1}
+.ty{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:6px;width:max-content}
+.ty-journal{background:#e8f0fb;color:#1d4f91}.ty-accepted{background:#e9f8ef;color:#1d7a46}.ty-chapter{background:#f3ecfb;color:#6b3fa0}.ty-conference{background:var(--peach);color:#c2410c}
+.pbody h4{margin:0 0 6px;color:var(--navy);font-size:1rem;line-height:1.45}
+.au{margin:0 0 3px;color:var(--muted);font-size:.88rem}
+.au b{color:var(--ink)}
+.ve{margin:0;font-size:.88rem;font-style:italic;color:#3a4758}
+.doi{align-self:center;font-size:.78rem;font-weight:800;color:var(--orange);border:1.5px solid #fbd0ad;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.doi:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.doi.soon{color:#1d7a46;border-color:#bfe7cf}
+.badge{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--orange);padding:2px 8px;border-radius:6px;margin-left:8px;vertical-align:2px}
+.pmore{text-align:center;margin-top:26px}
 /* team */
-.pi{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px}
-.pi img{width:240px;height:240px;object-fit:cover;border-radius:18px;border:4px solid var(--orange)}
-.pi h3{margin:0;color:var(--navy);font-size:1.6rem}
-.pi .role{color:var(--orange);font-weight:600;margin:4px 0 14px}
-.pi p{color:var(--muted);margin:0 0 16px}
-.links{display:flex;gap:10px;flex-wrap:wrap}
-.links a{border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+.pi{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px;position:relative;overflow:hidden}
+.pi:after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:30px solid var(--peach)}
+.pi .ph{position:relative}
+.pi .ph:before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:20px;background:linear-gradient(135deg,var(--orange),var(--orange2))}
+.pi img{position:relative;width:300px;height:330px;object-fit:cover;border-radius:20px}
+.pi h3{margin:0;color:var(--navy);font-size:2rem}
+.role{color:var(--orange);font-weight:700;margin:6px 0 16px}
+.pi p{color:#3a4758;margin:0 0 18px;position:relative;z-index:1}
+.links{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.links a{border:1px solid var(--line);padding:8px 15px;border-radius:999px;font-size:.84rem;font-weight:700;background:#fff}
 .links a:hover{border-color:var(--orange)}
-.teamgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
-.member{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center}
-.member .av{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,var(--navy),var(--orange));color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.4rem}
+.teamgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.member{border:2px dashed #d5dce6;border-radius:18px;padding:26px;text-align:center;background:#fff}
+.member .av{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;background:var(--peach);color:var(--orange);display:grid;place-items:center;font-weight:800;font-size:1.6rem}
 .member h4{margin:0;color:var(--navy)}
-.member span{color:var(--muted);font-size:.85rem}
-.member.open{border-style:dashed;background:var(--bg)}
-/* join */
-.join{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:24px;padding:56px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
-.join h2{margin:0 0 12px;font-size:2rem}
-.join p{color:#d5deec;margin:0}
-.join ul{margin:16px 0 0;padding-left:18px;color:#d5deec}
-/* footer */
-footer{background:var(--navy2);color:#aab6c9;padding:56px 0 28px;font-size:.92rem}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-footer img{height:50px;margin-bottom:14px}
-footer h5{color:#fff;margin:0 0 12px;font-size:.95rem}
-footer a{color:#aab6c9;display:block;margin-bottom:6px}
+.member span{color:var(--muted);font-size:.86rem}
+/* network */
+.netgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.country{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.25s}
+.country:hover{box-shadow:0 16px 40px rgba(11,37,69,.1)}
+.ch{display:flex;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ch .flag{font-size:1.6rem;line-height:1}
+.ch b{color:var(--navy);font-size:1.05rem;flex:1}
+.ch i{font-style:normal;background:var(--navy);color:#fff;font-weight:700;font-size:.78rem;border-radius:999px;padding:2px 10px}
+.country ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.country li{display:flex;align-items:center;gap:12px;font-size:.92rem}
+.mono{flex:0 0 42px;height:42px;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.74rem}
+.country li:nth-child(even) .mono{background:var(--orange)}
+/* join + footer */
+.join{background:linear-gradient(120deg,var(--orange),#ff9d45);color:#fff;border-radius:28px;padding:60px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.join:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:40px solid rgba(255,255,255,.15)}
+.join h2{margin:0 0 12px;font-size:2.3rem;line-height:1.15}
+.join p{margin:0;color:#fff7ef}
+.join ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.join li:before{content:"\2713";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.25);margin-right:10px;font-size:.75rem}
+.join .btn{background:var(--navy);color:#fff;position:relative;z-index:1}
+.join .btn:hover{background:#fff;color:var(--navy)}
+footer{background:var(--navy2);color:#9fb0c8;padding:64px 0 28px;font-size:.92rem;margin-top:100px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+footer img{height:52px;margin-bottom:16px}
+footer h5{color:#fff;margin:0 0 14px;font-size:.95rem}
+footer a{color:#9fb0c8;display:block;margin-bottom:8px}
 footer a:hover{color:var(--orange2)}
-footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;text-align:center}
-.reveal{opacity:0;transform:translateY(20px);transition:.7s ease}
+footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;text-align:center;font-size:.85rem}
+.totop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:50;font-size:1.2rem}
+.totop.on{opacity:1;pointer-events:auto}.totop:hover{background:var(--orange);color:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:900px){
-.nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line)}
-.nav ul.open{display:flex}
-.burger{display:block}
-.stats .grid{grid-template-columns:repeat(2,1fr)}
-.stat:nth-child(2){border-right:0}
-.two,.join,.pi{grid-template-columns:1fr}
-.cards{grid-template-columns:1fr 1fr}
-.teamgrid{grid-template-columns:1fr 1fr}
+@media(max-width:980px){
+.hero .wrap,.two,.join,.pi{grid-template-columns:1fr}
+.showcase{max-width:520px;margin:20px auto 0}
+.stats .grid{grid-template-columns:repeat(3,1fr)}.stat:nth-child(3){border-right:0}.stat:nth-child(-n+3){border-bottom:1px solid var(--line)}
+.cards{grid-template-columns:1fr 1fr}.teamgrid{grid-template-columns:1fr 1fr}
 footer .cols{grid-template-columns:1fr}
-.pi img{width:180px;height:180px}
+.pi img{width:100%;max-width:300px}
 }
-@media(max-width:600px){.cards{grid-template-columns:1fr}.join{padding:32px}section{padding:70px 0}}
+@media(max-width:900px){
+.nav ul{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:14px 20px 20px;gap:4px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px rgba(11,37,69,.12)}
+.nav ul.open{display:flex}.nav .cta{margin:6px 0 0;text-align:center}
+.burger{display:block}
+}
+@media(max-width:620px){
+.cards,.pillars,.teamgrid{grid-template-columns:1fr}
+.stats .grid{grid-template-columns:1fr 1fr}.stat{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
+.pub{grid-template-columns:1fr;gap:10px}.pmeta{flex-direction:row;align-items:center}.doi{justify-self:start}
+.join{padding:34px}.join h2{font-size:1.8rem}section{padding:72px 0}
+.f1,.f2{display:none}.frame{transform:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="prog"></div>
 
-<nav class="nav">
+<nav class="nav" id="nav">
 <div class="wrap">
-<a href="#top"><img src="logo.png" alt="B'deshi Emerging Research Lab logo"></a>
-<button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">&#9776;</button>
+<a href="#top" aria-label="Home"><img src="logo.png" alt="B'deshi Emerging Research Lab"></a>
+<button class="burger" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">&#9776;</button>
 <ul id="menu">
 <li><a href="#about">About</a></li>
+<li><a href="#highlights">Highlights</a></li>
 <li><a href="#research">Research</a></li>
 <li><a href="#publications">Publications</a></li>
 <li><a href="#team">Team</a></li>
@@ -158,14 +262,23 @@ footer .cols{grid-template-columns:1fr}
 </nav>
 
 <header class="hero" id="top">
-<div class="road"></div>
 <div class="wrap">
-<div class="eyebrow">AI &middot; Mobility &middot; Transportation</div>
-<h1>Research for <span>safer, smarter and fairer</span> transportation</h1>
-<p class="lead">B'deshi Emerging Research Lab is an independent nonprofit research group. We use machine learning, explainable AI and large language models to understand how people travel and to make transport systems work better for them.</p>
+<div>
+<div class="pill"><i>NONPROFIT</i>Independent research lab since 2023</div>
+<h1 class="serif">Research for <em>safer, smarter and fairer</em> transportation</h1>
+<p class="lead">B'deshi Emerging Research Lab uses machine learning, explainable AI and large language models to understand how people travel and to make transport systems safer for everyone.</p>
 <div class="btns">
-<a class="btn primary" href="#publications">Explore our research</a>
-<a class="btn ghost" href="#join">Collaborate with us</a>
+<a class="btn pri" href="#highlights">See our research &rarr;</a>
+<a class="btn gh" href="#join">Collaborate with us</a>
+</div>
+</div>
+<div class="showcase">
+<div class="frame">
+<div class="stage" id="hstage"><img src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-01-thumb.webp" alt="Micromobility crashes across France" class="on"><img src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-03-thumb.webp" alt="E-assist bicycles in Japan" class=""><img src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-06-thumb.webp" alt="What moves adoption of AI agents" class=""><img src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-08-thumb.webp" alt="Two round survey in seven cities of Bangladesh" class=""><img src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-09-thumb.webp" alt="Explaining individual predictions" class=""></div>
+<div class="cap"><span id="hcap">Research highlights</span><span class="dots" id="hdots"><b class="on"></b><b></b><b></b><b></b><b></b></span></div>
+</div>
+<div class="float f1"><b>50</b>publications</div>
+<div class="float f2"><b>11</b>countries</div>
 </div>
 </div>
 </header>
@@ -173,47 +286,103 @@ footer .cols{grid-template-columns:1fr}
 <div class="stats">
 <div class="wrap">
 <div class="grid">
-<div class="stat reveal"><b>40<i>+</i></b><span>Peer reviewed publications</span></div>
-<div class="stat reveal"><b>20<i>+</i></b><span>Undergraduate researchers mentored</span></div>
-<div class="stat reveal"><b>25<i>+</i></b><span>Collaborating institutions</span></div>
-<div class="stat reveal"><b>11</b><span>Countries in our network</span></div>
+<div class="stat reveal"><b data-n="32">0</b><span>Journal articles</span></div>
+<div class="stat reveal"><b data-n="17">0</b><span>Conference papers</span></div>
+<div class="stat reveal"><b data-n="20">0</b><span>Journals</span></div>
+<div class="stat reveal"><b data-n="30" data-plus="1">0</b><span>Students mentored</span></div>
+<div class="stat reveal"><b data-n="27">0</b><span>Partner institutions</span></div>
 </div>
 </div>
 </div>
 
 <section id="about">
 <div class="wrap two">
-<div class="reveal">
-<div class="head" style="margin-bottom:24px">
+<div class="about reveal">
+<div class="head" style="margin-bottom:22px">
 <div class="eyebrow">About the lab</div>
-<h2>Emerging researchers, global questions</h2>
+<h2 class="serif">Emerging researchers, global questions</h2>
 </div>
-<p>B'deshi Emerging Research Lab (BERL) was founded in 2023 by Mahbub Hassan. It is an international and mostly online lab with roots in Bangladesh. The lab gives undergraduate students from Bangladesh a real path into research. Members learn by working on full studies, from research design to publication.</p>
-<p>Our work focuses on transport problems in the Global South. We study road safety, public transport, travel behaviour and new mobility services. We also build open tools that link AI with traffic simulation. Our members have published in journals from Elsevier, Springer Nature, IEEE, MDPI and Frontiers.</p>
+<p>B'deshi Emerging Research Lab (BERL) was founded in September 2023 by Mahbub Hassan. It is an international and mostly online lab with roots in Bangladesh. The lab gives students from Bangladesh a real path into research. Members learn by doing full studies, from research design to publication.</p>
+<p>Our work focuses on transport problems in the Global South. We study road safety, public transport, travel behaviour and new mobility services. We also build open tools that link AI with traffic simulation.</p>
+<div class="quote serif">Our mission: transport research that is rigorous, open and useful to the people who travel every day.</div>
 </div>
 <div class="pillars reveal">
-<div class="pillar"><div class="n">01</div><div><h4>Rigorous research</h4><p>Survey, crash, simulation and big data studies built on sound methods.</p></div></div>
-<div class="pillar"><div class="n">02</div><div><h4>Mentorship</h4><p>Undergraduates coauthor papers and grow into independent researchers.</p></div></div>
-<div class="pillar"><div class="n">03</div><div><h4>Open science</h4><p>Code, tools and datasets shared openly wherever possible.</p></div></div>
-<div class="pillar"><div class="n">04</div><div><h4>Real world impact</h4><p>Evidence that helps planners and policy makers in developing countries.</p></div></div>
+<div class="pillar"><div class="n"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h4>Rigorous research</h4><p>Survey, crash, simulation and big data studies built on sound methods.</p></div>
+<div class="pillar"><div class="n"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h4>Mentorship</h4><p>Students coauthor papers and grow into independent researchers.</p></div>
+<div class="pillar"><div class="n"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div><h4>Open science</h4><p>Code, tools and data shared openly wherever possible.</p></div>
+<div class="pillar"><div class="n"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div><h4>Real world impact</h4><p>Evidence that helps planners and policy makers in developing countries.</p></div>
 </div>
 </div>
 </section>
 
-<section class="alt" id="research">
+<section class="alt" id="highlights">
+<div class="wrap">
+<div class="head c reveal">
+<div class="eyebrow">Research highlights</div>
+<h2 class="serif">Figures from our recent studies</h2>
+<p>Click any figure to view it in full size.</p>
+</div>
+<div class="figgrid">
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-01.webp" data-title="Micromobility crashes across France" data-text="Riders, e-scooter share, recorded severity and SHAP attribution by département, 2020 to 2025."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-01-thumb.webp" alt="Micromobility crashes across France. Riders, e-scooter share, recorded severity and SHAP attribution by département, 2020 to 2025."></div><figcaption><span class="ftag">Road safety</span><b>Micromobility crashes across France</b><span>Riders, e-scooter share, recorded severity and SHAP attribution by département, 2020 to 2025.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-02.webp" data-title="What drives crash severity" data-text="Global SHAP importance of the leading variables, ranking stability, and age and speed limit dependence."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-02-thumb.webp" alt="What drives crash severity. Global SHAP importance of the leading variables, ranking stability, and age and speed limit dependence."></div><figcaption><span class="ftag">Explainable AI</span><b>What drives crash severity</b><span>Global SHAP importance of the leading variables, ranking stability, and age and speed limit dependence.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-03.webp" data-title="E-assist bicycles in Japan" data-text="E-assist share of riders by prefecture, deaths in Greater Tokyo and Osaka, Kyoto and Kobe, and spatial clustering."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-03-thumb.webp" alt="E-assist bicycles in Japan. E-assist share of riders by prefecture, deaths in Greater Tokyo and Osaka, Kyoto and Kobe, and spatial clustering."></div><figcaption><span class="ftag">Road safety</span><b>E-assist bicycles in Japan</b><span>E-assist share of riders by prefecture, deaths in Greater Tokyo and Osaka, Kyoto and Kobe, and spatial clustering.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-04.webp" data-title="Fatality risk of e-assist riders" data-text="Adjusted risks, common support, misclassification and robustness checks for the estimated risk ratio."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-04-thumb.webp" alt="Fatality risk of e-assist riders. Adjusted risks, common support, misclassification and robustness checks for the estimated risk ratio."></div><figcaption><span class="ftag">Causal inference</span><b>Fatality risk of e-assist riders</b><span>Adjusted risks, common support, misclassification and robustness checks for the estimated risk ratio.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-05.webp" data-title="Validating the fatality model" data-text="Discrimination, precision and recall, calibration, model selection and decision curve analysis."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-05-thumb.webp" alt="Validating the fatality model. Discrimination, precision and recall, calibration, model selection and decision curve analysis."></div><figcaption><span class="ftag">Machine learning</span><b>Validating the fatality model</b><span>Discrimination, precision and recall, calibration, model selection and decision curve analysis.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-06.webp" data-title="What moves adoption of AI agents" data-text="Effects of broad data access and a personal agent on efficiency, privacy concern, delegation, trust and intention."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-06-thumb.webp" alt="What moves adoption of AI agents. Effects of broad data access and a personal agent on efficiency, privacy concern, delegation, trust and intention."></div><figcaption><span class="ftag">Agentic AI</span><b>What moves adoption of AI agents</b><span>Effects of broad data access and a personal agent on efficiency, privacy concern, delegation, trust and intention.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-07.webp" data-title="Roadmap for agentic travel simulation" data-text="Eight testable hypotheses placed on near, medium and long term horizons."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-07-thumb.webp" alt="Roadmap for agentic travel simulation. Eight testable hypotheses placed on near, medium and long term horizons."></div><figcaption><span class="ftag">Agentic AI</span><b>Roadmap for agentic travel simulation</b><span>Eight testable hypotheses placed on near, medium and long term horizons.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-08.webp" data-title="Two round survey in seven cities of Bangladesh" data-text="Study cities, record funnel, fieldwork calendar and weekly interviews, August 2025 to April 2026."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-08-thumb.webp" alt="Two round survey in seven cities of Bangladesh. Study cities, record funnel, fieldwork calendar and weekly interviews, August 2025 to April 2026."></div><figcaption><span class="ftag">Survey research</span><b>Two round survey in seven cities of Bangladesh</b><span>Study cities, record funnel, fieldwork calendar and weekly interviews, August 2025 to April 2026.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-09.webp" data-title="Explaining individual predictions" data-text="SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-09-thumb.webp" alt="Explaining individual predictions. SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles."></div><figcaption><span class="ftag">Explainable AI</span><b>Explaining individual predictions</b><span>SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles.</span></figcaption></figure>
+<figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-10.webp" data-title="Dependence, interactions and subgroups" data-text="SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-10-thumb.webp" alt="Dependence, interactions and subgroups. SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models."></div><figcaption><span class="ftag">Explainable AI</span><b>Dependence, interactions and subgroups</b><span>SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models.</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="research">
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Research areas</div>
-<h2>What we work on</h2>
+<h2 class="serif">What we work on</h2>
 <p>Six connected themes guide our studies.</p>
 </div>
 <div class="cards">
 <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.5-3 5.7V18H8v-3.3A7 7 0 0 1 12 2z"/><path d="M9 22h6"/></svg></div><h3>AI and large language models</h3><p>Machine learning, explainable AI and LLM agents for transport analysis and decision support.</p><div class="tags"><span>XAI</span><span>LLMs</span><span>Agentic AI</span></div></div>
 <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Road safety</h3><p>Risky driving and riding, professional drivers, crash severity and safety technology adoption.</p><div class="tags"><span>Crash analysis</span><span>Driver behaviour</span></div></div>
-<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h.01M17 20h.01M3 11h18"/></svg></div><h3>Public transport</h3><p>Transit efficiency, accessibility, ridership forecasting, subsidies and service evaluation.</p><div class="tags"><span>GTFS</span><span>Accessibility</span><span>Equity</span></div></div>
-<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Travel behaviour</h3><p>Mode choice, adoption of new mobility, ride hailing and behavioural modelling.</p><div class="tags"><span>PLS SEM</span><span>Choice models</span></div></div>
-<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><circle cx="18" cy="8" r="1.5"/></svg></div><h3>Intelligent transportation systems</h3><p>Adaptive signal control, ramp metering, digital twins, IoT and cybersecurity of traffic data.</p><div class="tags"><span>SUMO</span><span>VISSIM</span><span>Digital twins</span></div></div>
-<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Sustainable mobility</h3><p>Electric vehicles and motorcycles, charging access, shared micromobility and low carbon travel.</p><div class="tags"><span>EVs</span><span>Micromobility</span></div></div>
+<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h.01M17 20h.01M3 11h18"/></svg></div><h3>Public transport</h3><p>Transit efficiency, accessibility, ridership forecasting, Mobility as a Service and service evaluation.</p><div class="tags"><span>GTFS</span><span>MaaS</span><span>Accessibility</span></div></div>
+<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Travel behaviour</h3><p>Mode choice, vehicle ownership, adoption of new mobility and behavioural modelling.</p><div class="tags"><span>PLS SEM</span><span>fsQCA</span><span>Choice models</span></div></div>
+<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><circle cx="18" cy="8" r="1.5"/></svg></div><h3>Intelligent transportation systems</h3><p>Adaptive signal control, CAV platoons, digital twins, IoT, federated learning and quantum computing.</p><div class="tags"><span>SUMO</span><span>VISSIM</span><span>CAVs</span></div></div>
+<div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Energy and sustainable mobility</h3><p>Electric vehicles and buses, vehicle to grid, hydrogen, charging access and low carbon travel.</p><div class="tags"><span>EVs</span><span>V2G</span><span>Micromobility</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="jwrap" id="journals">
+<div class="wrap">
+<div class="head reveal">
+<div class="eyebrow">Published in</div>
+<h2 class="serif">20 peer reviewed journals</h2>
+<p>Our articles appear with Elsevier, Springer Nature, Nature Portfolio, IEEE, Frontiers, MDPI and Tech Science Press.</p>
+</div>
+<div class="jgrid">
+<div class="jt v0"><div class="jt-top"><span class="jt-ab">RE</span><span class="jt-n">4<small>papers</small></span></div><div class="jt-name">Results in Engineering</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v1"><div class="jt-top"><span class="jt-ab">ACME</span><span class="jt-n">4<small>papers</small></span></div><div class="jt-name">Archives of Computational Methods in Engineering</div><div class="jt-pub">Springer Nature</div></div>
+<div class="jt v2"><div class="jt-top"><span class="jt-ab">EE</span><span class="jt-n">3<small>papers</small></span></div><div class="jt-name">Energy Engineering</div><div class="jt-pub">Tech Science Press</div></div>
+<div class="jt v3"><div class="jt-top"><span class="jt-ab">TRPF</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">Transportation Research Part F: Traffic Psychology and Behaviour</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v0"><div class="jt-top"><span class="jt-ab">FFT</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">Frontiers in Future Transportation</div><div class="jt-pub">Frontiers</div></div>
+<div class="jt v1"><div class="jt-top"><span class="jt-ab">IA</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">IEEE Access</div><div class="jt-pub">IEEE</div></div>
+<div class="jt v2"><div class="jt-top"><span class="jt-ab">DCE</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">Discover Civil Engineering</div><div class="jt-pub">Springer Nature</div></div>
+<div class="jt v3"><div class="jt-top"><span class="jt-ab">SR</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Scientific Reports</div><div class="jt-pub">Nature Portfolio</div></div>
+<div class="jt v0"><div class="jt-top"><span class="jt-ab">TRIP</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Transportation Research Interdisciplinary Perspectives</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v1"><div class="jt-top"><span class="jt-ab">TP</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Transport Policy</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v2"><div class="jt-top"><span class="jt-ab">JPT</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Public Transportation</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v3"><div class="jt-top"><span class="jt-ab">CMES</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Computer Modeling in Engineering &amp; Sciences</div><div class="jt-pub">Tech Science Press</div></div>
+<div class="jt v0"><div class="jt-top"><span class="jt-ab">FSC</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Frontiers in Sustainable Cities</div><div class="jt-pub">Frontiers</div></div>
+<div class="jt v1"><div class="jt-top"><span class="jt-ab">CMC</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Computers, Materials &amp; Continua</div><div class="jt-pub">Tech Science Press</div></div>
+<div class="jt v2"><div class="jt-top"><span class="jt-ab">JTTS</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Transformative Technologies and Sustainable Development</div><div class="jt-pub">Springer Nature</div></div>
+<div class="jt v3"><div class="jt-top"><span class="jt-ab">ECM</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Energy Conversion and Management: X</div><div class="jt-pub">Elsevier</div></div>
+<div class="jt v0"><div class="jt-top"><span class="jt-ab">FT</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Future Transportation</div><div class="jt-pub">MDPI</div></div>
+<div class="jt v1"><div class="jt-top"><span class="jt-ab">AJST</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">ASEAN Journal of Scientific and Technological Reports</div><div class="jt-pub">Prince of Songkla University</div></div>
+<div class="jt v2"><div class="jt-top"><span class="jt-ab">IJIE</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">International Journal of Integrated Engineering</div><div class="jt-pub">Penerbit UTHM</div></div>
+<div class="jt v3"><div class="jt-top"><span class="jt-ab">JUM</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Urban Mobility</div><div class="jt-pub">Elsevier</div></div>
 </div>
 </div>
 </section>
@@ -222,29 +391,75 @@ footer .cols{grid-template-columns:1fr}
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Publications</div>
-<h2>Selected work</h2>
-<p>A selection of papers by lab members. See the full list on Google Scholar.</p>
+<h2 class="serif">Research output</h2>
+<p>50 publications: 29 journal articles, 3 accepted articles, 1 book chapter and 17 conference papers.</p>
 </div>
-<div class="filters">
-<button class="on" data-f="all">All</button>
-<button data-f="ai">AI and ITS</button>
-<button data-f="safety">Road safety</button>
-<button data-f="transit">Public transport</button>
+<div class="ptools">
+<div class="seg" id="ftype">
+<button class="on" data-f="all">All</button><button data-f="journal">Journal (29)</button><button data-f="accepted">Accepted (3)</button><button data-f="chapter">Chapter (1)</button><button data-f="conference">Conference (17)</button>
 </div>
+</div>
+<div class="ptools">
+<div class="seg" id="ftopic">
+<button class="on" data-f="all">All topics</button><button data-f="ai">AI and ITS</button><button data-f="safety">Road safety</button><button data-f="transit">Public transport</button><button data-f="energy">Energy and EVs</button>
+</div>
+<input id="psearch" type="search" placeholder="Search title, author or journal" aria-label="Search publications">
+</div>
+<div class="pcount" id="pcount"></div>
 <div id="publist">
-<div class="pub reveal" data-c="ai transit"><div class="yr">2026</div><div><h4>TransitSim-LLM: A closed-loop framework for GTFS-driven transit service evaluation using open-source LLMs and SUMO microsimulation<span class="badge">Lab paper</span></h4><div class="au">Hassan, M., &amp; Turjo, T. D.</div><div class="ve">Frontiers in Future Transportation, 7, 1961606. <a href="https://doi.org/10.3389/ffutr.2026.1961606">doi:10.3389/ffutr.2026.1961606</a></div></div></div>
-<div class="pub reveal" data-c="safety"><div class="yr">2026</div><div><h4>The trapped driver phenomenon: Risky driving intention among professional drivers in Bangladesh</h4><div class="au">Hassan, M., Turjo, T. D., Islam, M. K., &amp; Rahman, M. M.</div><div class="ve">Transportation Research Part F: Traffic Psychology and Behaviour, 122, 103789.</div></div></div>
-<div class="pub reveal" data-c="safety"><div class="yr">2026</div><div><h4>Investigating risky riding behaviors among young motorcyclists in Bangladesh using a modified motorcycle rider behavior questionnaire</h4><div class="au">Al Nafees, A., &amp; Hassan, M.</div><div class="ve">Transportation Research Part F: Traffic Psychology and Behaviour, 118, 103552.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2026</div><div><h4>A comprehensive survey of adaptive traffic signal control: Methods, applications, challenges, and future research</h4><div class="au">Hassan, M., Turjo, T. D., Rambe, A. H., Jusoh, M., Islam, M. K., et al.</div><div class="ve">Archives of Computational Methods in Engineering.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2026</div><div><h4>Integrating quantum computing into intelligent transportation systems: A comprehensive review</h4><div class="au">Sarkar, P., Hassan, M., Rambe, A. H., &amp; Jusoh, M.</div><div class="ve">Archives of Computational Methods in Engineering.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2025</div><div><h4>Large language models in transportation: A comprehensive bibliometric analysis of emerging trends, challenges, and future research</h4><div class="au">Hassan, M., Kabir, M. E., Jusoh, M., An, H. K., Negnevitsky, M., &amp; Li, C.</div><div class="ve">IEEE Access, 13, 132547 to 132598.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2025</div><div><h4>Application of machine learning in intelligent transport systems: A comprehensive review and bibliometric analysis</h4><div class="au">Hassan, M., Al Nafees, A., Shraban, S. S., Paul, A., &amp; Mahin, H. D.</div><div class="ve">Discover Civil Engineering, 2(1), 98.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2025</div><div><h4>Big data applications in intelligent transport systems: A bibliometric analysis and review</h4><div class="au">Hassan, M., Mahin, H. D., Al Nafees, A., Paul, A., &amp; Shraban, S. S.</div><div class="ve">Discover Civil Engineering, 2(1), 49.</div></div></div>
-<div class="pub reveal" data-c="transit"><div class="yr">2025</div><div><h4>Assessing public transit network efficiency and accessibility in Johor Bahru and Penang, Malaysia: A data-driven approach</h4><div class="au">Hassan, M., Mahin, H. D., Ahmed, F., Hassan, M. M., Rahaman, A., &amp; Abdullah, M.</div><div class="ve">Results in Engineering, 27, 106126.</div></div></div>
-<div class="pub reveal" data-c="ai"><div class="yr">2025</div><div><h4>Integration of extended reality technologies in transportation systems: A bibliometric analysis and review</h4><div class="au">Hassan, M., Shraban, S. S., Islam, M. A., Basaruddin, K. S., Ijaz, M. F., et al.</div><div class="ve">Results in Engineering, 26, 105334.</div></div></div>
-<div class="pub reveal" data-c="transit ai"><div class="yr">2024</div><div><h4>Public transport ridership forecasting using machine learning: A case study of Rapid Bus KL in Malaysia</h4><div class="au">Al Nafees, A., Hassan, M., Paul, A., Shraban, S. S., &amp; Mahin, H. D.</div><div class="ve">27th International Conference on Computer and Information Technology (ICCIT 2024).</div></div></div>
+<article class="pub" data-t="journal" data-c="safety"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>The trapped driver phenomenon: Risky driving intention among professional drivers in Bangladesh—Evidence from an extended job demands-resources model</h4><p class="au"><b>Hassan, M.</b>, Turjo, T. D., Islam, M. K., &amp; Rahman, M. M.</p><p class="ve">Transportation Research Part F: Traffic Psychology and Behaviour, 122, 103789.</p></div><a class="doi" href="https://doi.org/10.1016/j.trf.2026.103789" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>A machine learning and explainable AI framework for long distance travel mode choice: Evidence from Bangladesh</h4><p class="au"><b>Hassan, M.</b>, Turjo, T. D., Islam, M. K., &amp; Rahman, M. M.</p><p class="ve">Scientific Reports.</p></div><a class="doi" href="https://doi.org/10.1038/s41598-026-56550-1" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="safety"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>When helpers take the wheel: factors associated with shadow driving and perceived road safety risk among Bangladeshi truck assistants</h4><p class="au"><b>Hassan, M.</b>, Turjo, T. D., Parven, A., Amin, M. B., Islam, K. M. A., &amp; Debnath, G. C.</p><p class="ve">Transportation Research Interdisciplinary Perspectives, 102330.</p></div><a class="doi" href="https://doi.org/10.1016/j.trip.2026.102330" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="energy"><div class="pmeta"><span class="yr">2027</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Determinants of electric vehicle adoption intention in Bangladesh: Policy-relevant evidence from an extended UTAUT2 model using PLS-SEM and fsQCA</h4><p class="au"><b>Hassan, M.</b>, Turjo, T. D., Islam, M. K., &amp; Alam, M. S.</p><p class="ve">Transport Policy, 190, 104452.</p></div><a class="doi" href="https://doi.org/10.1016/j.tranpol.2026.104452" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Willingness to adopt Mobility as a Service in a pre-deployment context: Evidence from Bangladesh using a dual-method framework</h4><p class="au"><b>Hassan, M.</b>, Sarkar, P., Islam, M. K., &amp; Rahman, M. M. H.</p><p class="ve">Journal of Public Transportation.</p></div><a class="doi" href="https://doi.org/10.1016/j.jpubtr.2026.100176" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="safety ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Explainable machine learning for binary casualty prediction: Evidence from New South Wales</h4><p class="au"><b>Hassan, M.</b>, Choocharukul, K., Islam, M. A., &amp; Basaruddin, K. S.</p><p class="ve">Results in Engineering, 112401.</p></div><a class="doi" href="https://doi.org/10.1016/j.rineng.2026.112401" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>The role of federated learning in intelligent transportation systems: A systematic review of taxonomy, emerging trends, applications, open challenges, and future research directions</h4><p class="au"><b>Hassan, M.</b>, Ray, S. C., Islam, M. K., &amp; Rahman, M. M. H.</p><p class="ve">Computer Modeling in Engineering &amp; Sciences. Advance online publication.</p></div><a class="doi" href="https://doi.org/10.32604/cmes.2026.092525" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="energy"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Understanding e-mobility adoption intention among university students in Bangladesh: Evidence from an integrated PLS-SEM and fsQCA approach</h4><p class="au"><b>Hassan, M.</b>, Sarkar, P., Mia, M. S., Amin, M. B., Islam, K. M. A., Debnath, G. C., &amp; Nagy, Z.</p><p class="ve">Frontiers in Sustainable Cities, 8, 1878992.</p></div><a class="doi" href="https://doi.org/10.3389/frsc.2026.1878992" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="safety transit"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Determinants of commuter tolerance toward underage and unlicensed bus drivers: An empirical investigation using the Structural and Institutional Tolerance of Enforcement (SITE) framework</h4><p class="au"><b>Hassan, M.</b>, Ray, S. C., Amin, M. B., Debnath, G. C., &amp; Nagy, Z.</p><p class="ve">Frontiers in Future Transportation, 7, 1874850.</p></div><a class="doi" href="https://doi.org/10.3389/ffutr.2026.1874850" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>TransitSim-LLM: A closed-loop framework for GTFS-driven transit service evaluation using open-source LLMs and SUMO microsimulation<span class="badge">Lab paper</span></h4><p class="au"><b>Hassan, M.</b>, &amp; Turjo, T. D.</p><p class="ve">Frontiers in Future Transportation, 7, 1961606.</p></div><a class="doi" href="https://doi.org/10.3389/ffutr.2026.1961606" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>A comprehensive survey of adaptive traffic signal control: Methods, applications, challenges, and future research</h4><p class="au"><b>Hassan, M.</b>, Turjo, T. D., Rambe, A. H., Jusoh, M., Islam, M. K., Rahman, M. M. H., Alam, M. S., &amp; Rahman, M. M.</p><p class="ve">Archives of Computational Methods in Engineering.</p></div><a class="doi" href="https://doi.org/10.1007/s11831-026-10574-y" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Applications of IoT in intelligent transportation systems: Research landscape, technological innovations, challenges, and future opportunities</h4><p class="au"><b>Hassan, M.</b>, Islam, M. K., Alam, M. S., Amin, M. B., Rahman, M. M. H., Haque, M. E., &amp; Nagy, Z.</p><p class="ve">Computers, Materials &amp; Continua.</p></div><a class="doi" href="https://doi.org/10.32604/cmc.2026.085434" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Mobility-as-a-Service for sustainable transportation: A bibliometric and thematic review</h4><p class="au"><b>Hassan, M.</b>, Paul, A., Parven, A., &amp; Amin, M. B.</p><p class="ve">Journal of Transformative Technologies and Sustainable Development. Advance online publication.</p></div><a class="doi" href="https://doi.org/10.1007/s41314-026-00097-6" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="energy"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Carbon-aware vehicle-to-grid scheduling for energy-efficient electric mobility: Quantifying the incremental value of bidirectionality</h4><p class="au">Almajed, M., <b>Hassan, M.</b>, Ray, S. C., Islam, M. A., Haque, M. E., &amp; Haque, A. U.</p><p class="ve">Energy Engineering.</p></div><a class="doi" href="https://doi.org/10.32604/ee.2026.092008" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Integrating quantum computing into intelligent transportation systems: A comprehensive review of emerging trends, open challenges, and future research directions</h4><p class="au">Sarkar, P., <b>Hassan, M.</b>, Rambe, A. H., &amp; Jusoh, M.</p><p class="ve">Archives of Computational Methods in Engineering, Springer Nature.</p></div><a class="doi" href="https://doi.org/10.1007/s11831-026-10716-2" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="energy ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>An integrated framework of explainable artificial intelligence and large language models for shared mobility energy efficiency prediction and policy synthesis</h4><p class="au">Aljubairi, S., <b>Hassan, M.</b>, Mahin, H. D., Islam, M. A., Haque, M. E., &amp; Rahman, M. M. H.</p><p class="ve">Energy Engineering.</p></div><a class="doi" href="https://doi.org/10.32604/ee.2026.085666" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit energy ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Explainable machine learning for electric bus energy prediction under tropical urban conditions: A physics informed parametric framework</h4><p class="au">Almajed, M., <b>Hassan, M.</b>, Turjo, T. D., Islam, M. A., Haque, M. E., &amp; Rahman, M. M. H.</p><p class="ve">Energy Engineering, Tech Science Press.</p></div><a class="doi" href="https://doi.org/10.32604/ee.2026.084024" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="energy"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Hydrogen energy in transportation systems: A scientometric analysis of global research trends, open challenges, and future research opportunities</h4><p class="au"><b>Hassan, M.</b>, Sarkar, P., Amin, M. B., &amp; Zambak, M. F.</p><p class="ve">Energy Conversion and Management: X, 31, 102001.</p></div><a class="doi" href="https://doi.org/10.1016/j.ecmx.2026.102001" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="safety"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Investigating risky riding behaviors among young motorcyclists in Bangladesh using a modified motorcycle rider behavior questionnaire</h4><p class="au">Al Nafees, A., &amp; <b>Hassan, M.</b></p><p class="ve">Transportation Research Part F: Traffic Psychology and Behaviour, 118, 103552.</p></div><a class="doi" href="https://doi.org/10.1016/j.trf.2026.103552" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Machine learning in travel mode choice studies: A systematic literature review of applications, methods, and challenges</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Akter, S. T., Shraban, S. S., Basaruddin, K. S., &amp; Islam, M. A.</p><p class="ve">Results in Engineering, 28, 108140.</p></div><a class="doi" href="https://doi.org/10.1016/j.rineng.2025.108140" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Mapping the machine learning landscape in autonomous vehicles: A scientometric review of research trends, applications, challenges, and future directions</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Islam, M. K., Alam, E., Rambe, A. H., Jusoh, M., &amp; Sameer, M.</p><p class="ve">IEEE Access, 13, 182036 to 182077.</p></div><a class="doi" href="https://doi.org/10.1109/ACCESS.2025.3620637" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Understanding post COVID 19 household vehicle ownership dynamics through explainable machine learning</h4><p class="au"><b>Hassan, M.</b>, Shraban, S. S., Ahmed, F., Amin, M. B., &amp; Nagy, Z.</p><p class="ve">Future Transportation, 5(4), 136.</p></div><a class="doi" href="https://doi.org/10.3390/futuretransp5040136" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="transit"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Assessing public transit network efficiency and accessibility in Johor Bahru and Penang, Malaysia: A data driven approach</h4><p class="au"><b>Hassan, M.</b>, Mahin, H. D., Ahmed, F., Hassan, M. M., Rahaman, A., &amp; Abdullah, M.</p><p class="ve">Results in Engineering, 27, 106126.</p></div><a class="doi" href="https://doi.org/10.1016/j.rineng.2025.106126" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Integration of extended reality technologies in transportation systems: A bibliometric analysis and review of emerging trends, challenges, and future research</h4><p class="au"><b>Hassan, M.</b>, Shraban, S. S., Islam, M. A., Basaruddin, K. S., Ijaz, M. F., Kamarrudin, N. S. B., &amp; Takemura, H.</p><p class="ve">Results in Engineering, 26, 105334.</p></div><a class="doi" href="https://doi.org/10.1016/j.rineng.2025.105334" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Large language models in transportation: A comprehensive bibliometric analysis of emerging trends, challenges, and future research</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Jusoh, M., Ki An, H., Negnevitsky, M., &amp; Li, C.</p><p class="ve">IEEE Access, 13, 132547 to 132598.</p></div><a class="doi" href="https://doi.org/10.1109/ACCESS.2025.3589319" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Application of machine learning in intelligent transport systems: A comprehensive review and bibliometric analysis</h4><p class="au"><b>Hassan, M.</b>, Al Nafees, A., Shraban, S. S., Paul, A., &amp; Mahin, H. D.</p><p class="ve">Discover Civil Engineering, 2, 98.</p></div><a class="doi" href="https://doi.org/10.1007/s44290-025-00256-2" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Big data applications in intelligent transport systems: A bibliometric analysis and review</h4><p class="au"><b>Hassan, M.</b>, Mahin, H. D., Al Nafees, A., Paul, A., &amp; Shraban, S. S.</p><p class="ve">Discover Civil Engineering, 2, 49.</p></div><a class="doi" href="https://doi.org/10.1007/s44290-025-00205-z" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c=""><div class="pmeta"><span class="yr">2025</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>Investigating the performance of metering methods in managing unbalanced roundabouts using VISSIM</h4><p class="au"><b>Hassan, M.</b>, Ki, H. A., Mahin, H. D., Al Nafees, A., Shraban, S. S., &amp; Paul, A.</p><p class="ve">ASEAN Journal of Scientific and Technological Reports, 28(2), e255674.</p></div><a class="doi" href="https://doi.org/10.55164/ajstr.v28i2.255674" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="journal" data-c=""><div class="pmeta"><span class="yr">2024</span><span class="ty ty-journal">Journal</span></div><div class="pbody"><h4>A comprehensive review on the impact of gap parameters for multiple types of roundabouts in different traffic conditions</h4><p class="au"><b>Hassan, M.</b>, Al Nafees, A., Shraban, S. S., Mahin, H. D., Paul, A., &amp; Hong Ki, A.</p><p class="ve">International Journal of Integrated Engineering, 16(9), 1 to 20.</p></div><a class="doi" href="https://doi.org/10.30880/ijie.2024.16.09.001" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="accepted" data-c="transit energy"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-accepted">Accepted</span></div><div class="pbody"><h4>Determinants of shared micromobility adoption in Bangladesh: Evidence from a developing-country context</h4><p class="au"><b>Hassan, M.</b>, &amp; Choocharukul, K.</p><p class="ve">Journal of Urban Mobility. Accepted for publication.</p></div><span class="doi soon">In press</span></article>
+<article class="pub" data-t="accepted" data-c="transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-accepted">Accepted</span></div><div class="pbody"><h4>Trustworthy artificial intelligence in transportation systems: A comprehensive survey of foundations, assessment, governance, applications, challenges, and future directions</h4><p class="au"><b>Hassan, M.</b></p><p class="ve">Archives of Computational Methods in Engineering. Accepted for publication.</p></div><span class="doi soon">In press</span></article>
+<article class="pub" data-t="accepted" data-c="safety transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-accepted">Accepted</span></div><div class="pbody"><h4>Explainable AI in transportation safety and risk assessment: A bibliometric and critical review of emerging trends, applications, open challenges, and future directions</h4><p class="au">Turjo, T. D., <b>Hassan, M.</b>, Islam, M. K., &amp; Haque, M. E.</p><p class="ve">Archives of Computational Methods in Engineering. Accepted for publication.</p></div><span class="doi soon">In press</span></article>
+<article class="pub" data-t="chapter" data-c="transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-chapter">Book chapter</span></div><div class="pbody"><h4>Interpretable machine learning for public bus service efficiency: A SHAP-driven framework for operational analytics</h4><p class="au"><b>Hassan, M.</b>, Islam, M. K., Haque, M. E., &amp; Islam, M. A.</p><p class="ve">In M. Mirrashid, D. Jahed Armaghani, &amp; A. Azizi (Eds.), Intelligent Predictive Systems: AI and Machine Learning in Engineering (Emerging Trends in Mechatronics, pp. 29 to 47). Springer, Singapore.</p></div><a class="doi" href="https://doi.org/10.1007/978-981-95-7766-8_2" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="transit"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>A study on the impact of the newly constructed metro rail in Dhaka on travel behavior</h4><p class="au"><b>Hassan, M.</b>, Mehjabin, F., Al Nafees, A., Paul, A., Chowdhury, M. A. H., Mahin, H. D., &amp; Reza, M. S.</p><p class="ve">In Proceedings of the 13th Asia Pacific Conference on Transportation and the Environment (APTE 2024), Lecture Notes in Civil Engineering, Springer (pp. 103 to 121).</p></div><a class="doi" href="https://doi.org/10.1007/978-981-96-9642-0_9" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Few-shot adaptive tiny machine learning for edge-based traffic flow prediction</h4><p class="au"><b>Hassan, M.</b>, Ray, S. C., Gupta, A. B., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/PECCII70991.2026.11662000" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="transit ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>An interpretable machine learning framework for used car price prediction using large language models</h4><p class="au">Bushra, F., <b>Hassan, M.</b>, Gupta, A. B., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/PECCII70991.2026.11661998" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Intelligent traffic signal control using Q-learning with SUMO simulation</h4><p class="au">Turjo, T. D., <b>Hassan, M.</b>, Gupta, A. B., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/PECCII70991.2026.11661953" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="transit energy ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Analysis of electric hybrid trolleybus systems using SUMO simulation: An integrated assessment</h4><p class="au">Sarkar, P., <b>Hassan, M.</b>, Gupta, A. B., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII) (pp. 1 to 5). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/PECCII70991.2026.11662102" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Drone-based traffic monitoring and performance analysis using SUMO-TraCI simulation</h4><p class="au">Barua, S., Turjo, T. D., <b>Hassan, M.</b>, Gupta, A. B., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/PECCII70991.2026.11662073" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="energy ai"><div class="pmeta"><span class="yr">2026</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Energy and emission implications of electric and autonomous vehicle deployment in Saudi Arabia’s urban transport systems</h4><p class="au">Islam, M. K., <b>Hassan, M.</b>, Sameer, M., &amp; Gazder, U.</p><p class="ve">In Proceedings of the 2026 International Conference on Frontiers of Engineering and Emerging Technologies (FET) (pp. 1 to 5). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/FET68771.2026.11601878" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Leveraging large language models to investigate the decoy effect in route choice behavior</h4><p class="au"><b>Hassan, M.</b>, Narupiti, S., Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 International Conference on Sustainable Technology and Engineering (i-COSTE) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/i-coste68047.2025.11467175" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="energy ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Time delay induced dynamics and stability of CAV platoons: A numerical framework using nonlinear DDEs</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 7th International Conference on Electrical, Control and Instrumentation Engineering (ICECIE) (pp. 189 to 196). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/icecie66637.2025.11363811" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Bilevel optimization framework for urban toll pricing under stochastic user equilibrium: A metaheuristic approach</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET) (pp. 310 to 315). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/iicaiet67254.2025.11265090" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="energy ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Energy optimal routing optimization for connected and autonomous vehicles in urban networks: A numerical modeling approach</h4><p class="au"><b>Hassan, M.</b>, Kabir, M. E., Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET) (pp. 304 to 309). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/iicaiet67254.2025.11265577" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Explainable machine learning for understanding trip mode choice: Evidence from the 2022 U.S</h4><p class="au"><b>Hassan, M.</b>, Akter, S. T., Islam Lamun, S. S., Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">National Household Travel Survey. In Proceedings of the 2025 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET) (pp. 322 to 327). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/iicaiet67254.2025.11265593" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Predicting online delivery adoption during COVID 19: A machine learning approach</h4><p class="au">Paul, A., <b>Hassan, M.</b>, Bhuiyan, T., Hassan, M. M., &amp; Rahman, M. M.</p><p class="ve">In Proceedings of the 2025 International Conference on Sustainable Technology and Engineering (i-COSTE) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/i-coste68047.2025.11467557" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Modeling stop and go wave dissipation under partial CAV penetration using a multi class CTM</h4><p class="au">Mahin, H. D., <b>Hassan, M.</b>, Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 International Conference on Sustainable Technology and Engineering (i-COSTE) (pp. 1 to 6). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/i-coste68047.2025.11467217" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="energy ai"><div class="pmeta"><span class="yr">2025</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Sociodemographic determinants of gasoline vehicle ownership in the United States: A machine learning approach</h4><p class="au">Shraban, S. S., <b>Hassan, M.</b>, Bhuiyan, T., &amp; Hassan, M. M.</p><p class="ve">In Proceedings of the 2025 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET) (pp. 328 to 333). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/iicaiet67254.2025.11265464" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="transit ai"><div class="pmeta"><span class="yr">2024</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Public transport ridership forecasting using machine learning: A case study of Rapid Bus KL in Malaysia</h4><p class="au">Al Nafees, A., <b>Hassan, M.</b>, Paul, A., Shraban, S. S., &amp; Mahin, H. D.</p><p class="ve">In Proceedings of the 2024 27th International Conference on Computer and Information Technology (ICCIT) (pp. 3366 to 3371). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/ICCIT64611.2024.11021879" target="_blank" rel="noopener">DOI</a></article>
+<article class="pub" data-t="conference" data-c="ai"><div class="pmeta"><span class="yr">2024</span><span class="ty ty-conference">Conference</span></div><div class="pbody"><h4>Vehicle class detection and counting on a Malaysian road using YOLOv8 and OpenCV</h4><p class="au"><b>Hassan, M.</b>, Mahin, H. D., Jusoh, M., Al Nafees, A., Paul, A., &amp; Islam, M. A.</p><p class="ve">In Proceedings of the 2024 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET) (pp. 271 to 275). IEEE.</p></div><a class="doi" href="https://doi.org/10.1109/IICAIET62352.2024.10729957" target="_blank" rel="noopener">DOI</a></article>
 </div>
-<div class="more"><a class="btn primary" href="https://scholar.google.com/citations?user=PGwRExQAAAAJ">Full list on Google Scholar</a></div>
+<p id="pempty" style="display:none;color:var(--muted)">No publications match this filter.</p>
+<div class="pmore"><a class="btn pri" href="#" id="pmore">Show all publications</a> <a class="btn out" href="https://scholar.google.com/citations?user=PGwRExQAAAAJ" target="_blank" rel="noopener">Google Scholar</a></div>
 </div>
 </section>
 
@@ -252,27 +467,28 @@ footer .cols{grid-template-columns:1fr}
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Our team</div>
-<h2>People behind the research</h2>
+<h2 class="serif">People behind the research</h2>
 </div>
 <div class="pi reveal">
-<img src="https://mahbubchula.github.io/mahbub/assets/images/profile.jpg" alt="Mahbub Hassan">
+<div class="ph"><img src="https://mahbubchula.github.io/mahbub/assets/images/profile-new.jpg" alt="Mahbub Hassan" onerror="this.src='https://mahbubchula.github.io/mahbub/assets/images/profile.jpg'"></div>
 <div>
-<h3>Mahbub Hassan</h3>
+<h3 class="serif">Mahbub Hassan</h3>
 <div class="role">Founder and Principal Researcher</div>
-<p>Mahbub Hassan is a transportation engineering researcher. His work applies AI, explainable machine learning and large language models to road safety, public transport and sustainable mobility. He founded the lab in 2023 and has mentored more than 20 undergraduate researchers to published papers.</p>
+<p>Mahbub Hassan is a transportation engineering researcher. His work applies AI, explainable machine learning and large language models to road safety, public transport and sustainable mobility. He founded the lab in September 2023 and has mentored more than 30 students through study design, data analysis and publication.</p>
 <div class="links">
-<a href="https://orcid.org/0009-0006-1956-8159">ORCID</a>
-<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ">Google Scholar</a>
-<a href="https://www.linkedin.com/in/mahbub-hassan-93b8073b7/">LinkedIn</a>
-<a href="https://mahbubchula.github.io/mahbub/">Personal website</a>
-<a href="mailto:mahbub.hassan@ieee.org">Email</a>
+<a href="https://orcid.org/0009-0006-1956-8159" target="_blank" rel="noopener">ORCID</a>
+<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://www.researchgate.net/profile/Mahbub-Hassan-4" target="_blank" rel="noopener">ResearchGate</a>
+<a href="https://www.linkedin.com/in/mahbub-hassan-93b8073b7/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://mahbubchula.github.io/mahbub/" target="_blank" rel="noopener">Personal website</a>
 </div>
 </div>
 </div>
-<!-- Research assistants: add one <div class="member"> block per person inside the grid below -->
+<!-- Research assistants: add one member card per person inside the grid below -->
 <div class="teamgrid">
-<div class="member open reveal"><div class="av">+</div><h4>Research assistants</h4><span>Profiles coming soon</span></div>
-<div class="member open reveal"><div class="av">+</div><h4>You?</h4><span><a href="#join">Join the lab</a></span></div>
+<div class="member reveal"><div class="av">+</div><h4>Research assistants</h4><span>Profiles coming soon</span></div>
+<div class="member reveal"><div class="av">+</div><h4>Alumni</h4><span>Profiles coming soon</span></div>
+<div class="member reveal"><div class="av">+</div><h4>You?</h4><span><a href="#join">Join the lab</a></span></div>
 </div>
 </div>
 </section>
@@ -281,54 +497,39 @@ footer .cols{grid-template-columns:1fr}
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Collaboration network</div>
-<h2>Where our coauthors work</h2>
-<p>Lab members have published with researchers at these institutions.</p>
+<h2 class="serif">27 institutions in 11 countries</h2>
+<p>Lab members have published with researchers at these universities.</p>
 </div>
-<div class="chips reveal">
-<div class="chip">Chulalongkorn University<small>Thailand</small></div>
-<div class="chip">Prince of Songkla University<small>Thailand</small></div>
-<div class="chip">Universiti Malaysia Perlis<small>Malaysia</small></div>
-<div class="chip">Universiti Sains Malaysia<small>Malaysia</small></div>
-<div class="chip">Universiti Tun Hussein Onn Malaysia<small>Malaysia</small></div>
-<div class="chip">Universiti Utara Malaysia<small>Malaysia</small></div>
-<div class="chip">INTI International University<small>Malaysia</small></div>
-<div class="chip">King Faisal University<small>Saudi Arabia</small></div>
-<div class="chip">King Saud University<small>Saudi Arabia</small></div>
-<div class="chip">University of Bahrain<small>Bahrain</small></div>
-<div class="chip">University of Debrecen<small>Hungary</small></div>
-<div class="chip">John von Neumann University<small>Hungary</small></div>
-<div class="chip">Tokyo University of Science<small>Japan</small></div>
-<div class="chip">University of Adelaide<small>Australia</small></div>
-<div class="chip">Chitkara University<small>India</small></div>
-<div class="chip">Guizhou University<small>China</small></div>
-<div class="chip">Jiujiang University<small>China</small></div>
-<div class="chip">Washington University of Science and Technology<small>USA</small></div>
-<div class="chip">Ahsanullah University of Science and Technology<small>Bangladesh</small></div>
-<div class="chip">Hajee Mohammad Danesh Science and Technology University<small>Bangladesh</small></div>
-<div class="chip">Sylhet Engineering College<small>Bangladesh</small></div>
-<div class="chip">Bangladesh Army University of Science and Technology<small>Bangladesh</small></div>
-<div class="chip">United International University<small>Bangladesh</small></div>
-<div class="chip">Southeast University<small>Bangladesh</small></div>
-<div class="chip">Atish Dipankar University of Science and Technology<small>Bangladesh</small></div>
-<div class="chip">State University of Bangladesh<small>Bangladesh</small></div>
+<div class="netgrid">
+<div class="country reveal"><div class="ch"><span class="flag">🇧🇩</span><b>Bangladesh</b><i>8</i></div><ul><li><span class="mono">AUST</span>Ahsanullah University of Science and Technology</li><li><span class="mono">HMDS</span>Hajee Mohammad Danesh Science and Technology University</li><li><span class="mono">SEC</span>Sylhet Engineering College</li><li><span class="mono">BAUS</span>Bangladesh Army University of Science and Technology</li><li><span class="mono">UIU</span>United International University</li><li><span class="mono">SU</span>Southeast University</li><li><span class="mono">ADUS</span>Atish Dipankar University of Science and Technology</li><li><span class="mono">SUB</span>State University of Bangladesh</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇲🇾</span><b>Malaysia</b><i>5</i></div><ul><li><span class="mono">UMP</span>Universiti Malaysia Perlis</li><li><span class="mono">USM</span>Universiti Sains Malaysia</li><li><span class="mono">UTHO</span>Universiti Tun Hussein Onn Malaysia</li><li><span class="mono">UUM</span>Universiti Utara Malaysia</li><li><span class="mono">IIU</span>INTI International University</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇹🇭</span><b>Thailand</b><i>2</i></div><ul><li><span class="mono">CU</span>Chulalongkorn University</li><li><span class="mono">PSU</span>Prince of Songkla University</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇸🇦</span><b>Saudi Arabia</b><i>2</i></div><ul><li><span class="mono">KFU</span>King Faisal University</li><li><span class="mono">KSU</span>King Saud University</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇺🇸</span><b>United States</b><i>2</i></div><ul><li><span class="mono">FIU</span>Florida International University</li><li><span class="mono">WUST</span>Washington University of Science and Technology</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇨🇳</span><b>China</b><i>2</i></div><ul><li><span class="mono">GU</span>Guizhou University</li><li><span class="mono">JU</span>Jiujiang University</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇭🇺</span><b>Hungary</b><i>2</i></div><ul><li><span class="mono">UD</span>University of Debrecen</li><li><span class="mono">JNU</span>John von Neumann University</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇧🇭</span><b>Bahrain</b><i>1</i></div><ul><li><span class="mono">UB</span>University of Bahrain</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇯🇵</span><b>Japan</b><i>1</i></div><ul><li><span class="mono">TUS</span>Tokyo University of Science</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇦🇺</span><b>Australia</b><i>1</i></div><ul><li><span class="mono">UA</span>University of Adelaide</li></ul></div>
+<div class="country reveal"><div class="ch"><span class="flag">🇮🇳</span><b>India</b><i>1</i></div><ul><li><span class="mono">CU</span>Chitkara University</li></ul></div>
 </div>
 </div>
 </section>
 
-<section id="join" style="padding-top:20px">
+<section id="join" style="padding:0">
 <div class="wrap">
 <div class="join reveal">
 <div>
-<h2>Join or collaborate with us</h2>
-<p>We welcome motivated undergraduate students and research partners. You will work on real studies and coauthor papers.</p>
+<h2 class="serif">Join or collaborate with us</h2>
+<p>We welcome motivated students and research partners. You will work on real studies and coauthor papers.</p>
 <ul>
-<li>Undergraduate research positions (online)</li>
+<li>Student research positions (online)</li>
 <li>Joint studies with universities and agencies</li>
 <li>Data sharing and survey partnerships</li>
 </ul>
 </div>
-<div style="text-align:center">
-<a class="btn primary" href="mailto:mahbub.hassan@ieee.org?subject=Joining%20B'deshi%20Emerging%20Research%20Lab">Email the lab</a>
+<div style="text-align:center;position:relative;z-index:1">
+<a class="btn" href="mailto:mahbub.hassan@ieee.org?subject=Joining%20B'deshi%20Emerging%20Research%20Lab">Email the lab &rarr;</a>
 <p style="margin-top:14px;font-size:.9rem">Send a short note about your interests and background.</p>
 </div>
 </div>
@@ -340,32 +541,62 @@ footer .cols{grid-template-columns:1fr}
 <div class="cols">
 <div>
 <img src="logo-dark.png" alt="B'deshi Emerging Research Lab">
-<p>An independent nonprofit research group on AI, mobility and transportation. Founded 2023, Bangladesh.</p>
+<p>An independent nonprofit research group on AI, mobility and transportation. Founded September 2023, Bangladesh.</p>
 </div>
 <div>
 <h5>Explore</h5>
-<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a>
+<a href="#about">About</a><a href="#highlights">Research highlights</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#network">Network</a>
 </div>
 <div>
 <h5>Connect</h5>
 <a href="mailto:mahbub.hassan@ieee.org">mahbub.hassan@ieee.org</a>
-<a href="https://www.linkedin.com/company/103735418/">LinkedIn</a>
-<a href="https://github.com/bdeshilab">GitHub</a>
-<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ">Google Scholar</a>
+<a href="https://www.linkedin.com/company/103735418/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/bdeshilab" target="_blank" rel="noopener">GitHub</a>
+<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
 </div>
 </div>
 <div class="copy">&copy; 2026 B'deshi Emerging Research Lab. All rights reserved.</div>
 </div>
 </footer>
 
+<a href="#top" class="totop" id="totop" aria-label="Back to top">&uarr;</a>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous">&lsaquo;</button><img alt=""><div class="lt"><b></b><span></span></div><button class="nx" aria-label="Next">&rsaquo;</button></div>
+
 <script>
-document.querySelectorAll('.nav ul a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
-document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-const f=b.dataset.f;document.querySelectorAll('#publist .pub').forEach(p=>{p.style.display=(f==='all'||p.dataset.c.split(' ').includes(f))?'':'none'});
-}));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>$('#menu').classList.remove('open')));
+// scroll effects
+const secs=$$('section[id]');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.width=(y/h*100)+'%';$('#nav').classList.toggle('scrolled',y>10);$('#totop').classList.toggle('on',y>700);
+let cur='';secs.forEach(s=>{if(y>=s.offsetTop-120)cur=s.id});$$('#menu a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur))},{passive:true});
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+const b=e.target.querySelector('[data-n]');if(b){const n=+b.dataset.n,p=b.dataset.plus?'<i>+</i>':'';let t0=null;const st=ts=>{t0=t0||ts;const k=Math.min((ts-t0)/1200,1);b.innerHTML=Math.round(n*(1-Math.pow(1-k,3)))+p;if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+// hero slideshow
+const hs=$$('#hstage img'),hd=$$('#hdots b');let hi=0;
+setInterval(()=>{hs[hi].classList.remove('on');hd[hi].classList.remove('on');hi=(hi+1)%hs.length;hs[hi].classList.add('on');hd[hi].classList.add('on');$('#hcap').textContent=hs[hi].alt},4000);
+$('#hcap').textContent=hs[0].alt;
+// lightbox
+const figs=$$('.fig'),lb=$('#lb');let fi=0;
+function show(i){fi=(i+figs.length)%figs.length;const f=figs[fi];lb.querySelector('img').src=f.dataset.full;lb.querySelector('img').alt=f.dataset.title;lb.querySelector('.lt b').textContent=f.dataset.title;lb.querySelector('.lt span').textContent=f.dataset.text;lb.classList.add('open');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('open');document.body.style.overflow=''}
+figs.forEach((f,i)=>f.addEventListener('click',()=>show(i)));
+lb.querySelector('.x').onclick=hide;lb.querySelector('.pv').onclick=e=>{e.stopPropagation();show(fi-1)};lb.querySelector('.nx').onclick=e=>{e.stopPropagation();show(fi+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)hide()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(fi-1);if(e.key==='ArrowRight')show(fi+1)});
+// publications
+let fT='all',fC='all',q='',showAll=false;
+function applyP(){let n=0,shown=0;$$('#publist .pub').forEach(p=>{
+const ok=(fT==='all'||p.dataset.t===fT)&&(fC==='all'||p.dataset.c.split(' ').includes(fC))&&(!q||p.textContent.toLowerCase().includes(q));
+if(ok){n++;const vis=showAll||fT!=='all'||fC!=='all'||q||n<=10;p.classList.toggle('hide',!vis);if(vis)shown++}else p.classList.add('hide')});
+$('#pempty').style.display=n?'none':'block';$('#pmore').style.display=(n>shown)?'':'none';
+$('#pcount').textContent='Showing '+shown+' of '+n+' publications';}
+function wire(id,set){$$('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{$$('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');set(b.dataset.f);applyP()}))}
+wire('ftype',v=>fT=v);wire('ftopic',v=>fC=v);
+$('#psearch').addEventListener('input',e=>{q=e.target.value.toLowerCase().trim();applyP()});
+$('#pmore').addEventListener('click',e=>{e.preventDefault();showAll=true;applyP()});
+applyP();
 </script>
 </body>
 </html>
