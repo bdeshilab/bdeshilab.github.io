@@ -296,7 +296,7 @@ footer .cols{grid-template-columns:1fr}
 @media(max-width:700px){.netmap{padding:10px;margin-inline:-8px}.nm-label{font-size:24px;stroke-width:6px;display:none}.is-home .nm-label,.nm-node.is-lit .nm-label{display:block}}
 </style>
 <link rel="stylesheet" href="family.css?v=20261231">
-<link rel="stylesheet" href="journal-covers.css?v=20261231">
+<link rel="stylesheet" href="journal-covers.css?v=20261231e">
 </head>
 <body>
 <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})()</script>
@@ -627,7 +627,7 @@ footer .cols{grid-template-columns:1fr}
 <a href="#top" class="totop" id="totop" aria-label="Back to top">&uarr;</a>
 <div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous">&lsaquo;</button><img alt=""><div class="lt"><b></b><span></span></div><button class="nx" aria-label="Next">&rsaquo;</button></div>
 
-<script src="journal-covers.js?v=20261231c" data-logos="publishers/"></script>
+<script src="journal-covers.js?v=20261231e" data-logos="publishers/"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $$('#menu a').forEach(a=>a.addEventListener('click',()=>{$('#menu').classList.remove('open');$('#burger').setAttribute('aria-expanded','false')}));
@@ -661,7 +661,7 @@ const n=$$('#publist .pub').filter(p=>p.dataset.c.split(' ').includes(f)).length
 b.addEventListener('click',()=>{$('#ftype button').click();$('#psearch').value='';q='';const t=$('#ftopic [data-f='+f+']');t.click();$('#publications').scrollIntoView();t.focus({preventScroll:true})});card.append(b)});
 const shelf=$('.jgrid');shelf.classList.add('shelf');
 shelf.innerHTML=$$('.jgrid .jt').map(t=>{const name=t.querySelector('.jt-name').textContent,c=+t.querySelector('.jt-n').firstChild.data,j=JournalCovers.find(name);return '<button type="button" aria-label="'+name.replace(/&/g,'&amp;')+', show '+c+(c===1?' paper':' papers')+'" data-j="'+name.replace(/&/g,'&amp;')+'">'+JournalCovers.html(j)+'<span class="shelf-count">'+c+(c===1?' paper':' papers')+'</span></button>'}).join('');
-shelf.insertAdjacentHTML('afterend','<p class="shelf-note">Choose a cover to see our papers in that journal. Most covers are drawn for this website and are not the publishers’ own artwork. Original covers and logos belong to their publishers.</p>');
+shelf.insertAdjacentHTML('afterend','<p class="shelf-note">Choose a cover to see our papers in that journal. Original covers and logos belong to their publishers. The other covers are drawn for this website.</p>');
 shelf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#ftype button').click();$('#ftopic button').click();$('#psearch').value=b.dataset.j;q=JournalCovers.plain(b.dataset.j);applyP();$('#publications').scrollIntoView();$('#psearch').focus({preventScroll:true})});
 // publications
 let fT='all',fC='all',q='',showAll=false;
