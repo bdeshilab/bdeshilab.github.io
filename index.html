@@ -132,19 +132,6 @@ section{padding:100px 0}
 .jwrap .wrap{position:relative}
 .jwrap .eyebrow{color:var(--orange2)}.jwrap .head h2{color:#fff}.jwrap .head p{color:#b9c6d8}
 .jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
-.jt{position:relative;border-radius:16px;padding:18px;min-height:190px;display:flex;flex-direction:column;overflow:hidden;transition:.3s;border:1px solid rgba(255,255,255,.1)}
-.jt:hover{transform:translateY(-4px) rotate(-.4deg)}
-.jt:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--orange)}
-.jt.v0{background:linear-gradient(160deg,#13315c,#0b2545)}
-.jt.v1{background:linear-gradient(160deg,#1d3f6e,#102a4d)}
-.jt.v2{background:linear-gradient(160deg,#173a63,#0a1f3a)}
-.jt.v3{background:linear-gradient(160deg,#21456f,#0e2747)}
-.jt-top{display:flex;justify-content:space-between;align-items:flex-start;padding-left:8px}
-.jt-ab{font-family:Fraunces,Georgia,serif;font-size:1.5rem;color:var(--orange2);letter-spacing:.02em}
-.jt-n{font-size:1.7rem;font-weight:800;line-height:1;text-align:right}
-.jt-n small{display:block;font-size:.66rem;font-weight:600;color:#9fb0c8;text-transform:uppercase;letter-spacing:.08em;margin-top:3px}
-.jt-name{margin-top:auto;padding-left:8px;font-weight:700;font-size:.95rem;line-height:1.35}
-.jt-pub{padding-left:8px;color:#9fb0c8;font-size:.78rem;margin-top:4px}
 /* publications */
 .ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
 .seg{display:flex;flex-wrap:wrap;gap:6px;background:var(--bg);padding:5px;border-radius:999px;border:1px solid var(--line)}
@@ -345,7 +332,7 @@ section{padding:72px 0}
 <a class="btn pri" href="#highlights">See our research &rarr;</a>
 <a class="btn gh" href="#join">Collaborate with us</a>
 </div>
-<div class="chips"><span><b>52</b>publications</span><span><b>11</b>countries</span></div>
+<div class="chips"><span><b data-num="total">52</b>publications</span><span><b data-num="countries">11</b>countries</span></div>
 </div>
 <div class="showcase">
 <div data-flow="hero"></div>
@@ -356,11 +343,11 @@ section{padding:72px 0}
 <div class="stats">
 <div class="wrap">
 <div class="grid">
-<div class="stat reveal"><b data-n="34">0</b><span>Journal articles</span></div>
-<div class="stat reveal"><b data-n="17">0</b><span>Conference papers</span></div>
-<div class="stat reveal"><b data-n="21">0</b><span>Journals</span></div>
+<div class="stat reveal"><b data-n="34" data-num="journals">0</b><span>Journal articles</span></div>
+<div class="stat reveal"><b data-n="17" data-num="conference">0</b><span>Conference papers</span></div>
+<div class="stat reveal"><b data-n="21" data-num="titles">0</b><span>Journals</span></div>
 <div class="stat reveal"><b data-n="30" data-plus="1">0</b><span>Students mentored</span></div>
-<div class="stat reveal"><b data-n="27">0</b><span>Partner institutions</span></div>
+<div class="stat reveal"><b data-n="27" data-num="institutions">0</b><span>Partner institutions</span></div>
 </div>
 </div>
 </div>
@@ -429,31 +416,10 @@ section{padding:72px 0}
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Our journals</div>
-<h2 class="serif">34 papers in 21 peer reviewed journals</h2>
-<p>30 are published and 4 are accepted. Our articles appear with Elsevier, Springer Nature, Nature Portfolio, IEEE, Frontiers, MDPI and Tech Science Press.</p>
+<h2 class="serif"><span data-num="journals">34</span> papers in <span data-num="titles">21</span> peer reviewed journals</h2>
+<p><span data-num="journal">30</span> published and <span data-num="accepted">4</span> accepted. Our articles appear with Elsevier, Springer Nature, Nature Portfolio, IEEE, Frontiers, MDPI and Tech Science Press.</p>
 </div>
 <div class="jgrid">
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">RE</span><span class="jt-n">4<small>papers</small></span></div><div class="jt-name">Results in Engineering</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v1"><div class="jt-top"><span class="jt-ab">ACME</span><span class="jt-n">4<small>papers</small></span></div><div class="jt-name">Archives of Computational Methods in Engineering</div><div class="jt-pub">Springer Nature</div></div>
-<div class="jt v2"><div class="jt-top"><span class="jt-ab">TRPF</span><span class="jt-n">3<small>papers</small></span></div><div class="jt-name">Transportation Research Part F: Traffic Psychology and Behaviour</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v3"><div class="jt-top"><span class="jt-ab">EE</span><span class="jt-n">3<small>papers</small></span></div><div class="jt-name">Energy Engineering</div><div class="jt-pub">Tech Science Press</div></div>
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">FFT</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">Frontiers in Future Transportation</div><div class="jt-pub">Frontiers</div></div>
-<div class="jt v1"><div class="jt-top"><span class="jt-ab">IA</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">IEEE Access</div><div class="jt-pub">IEEE</div></div>
-<div class="jt v2"><div class="jt-top"><span class="jt-ab">DCE</span><span class="jt-n">2<small>papers</small></span></div><div class="jt-name">Discover Civil Engineering</div><div class="jt-pub">Springer Nature</div></div>
-<div class="jt v3"><div class="jt-top"><span class="jt-ab">SR</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Scientific Reports</div><div class="jt-pub">Nature Portfolio</div></div>
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">TRIP</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Transportation Research Interdisciplinary Perspectives</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v1"><div class="jt-top"><span class="jt-ab">TP</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Transport Policy</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v2"><div class="jt-top"><span class="jt-ab">JUM</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Urban Mobility</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v3"><div class="jt-top"><span class="jt-ab">JPT</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Public Transportation</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">CMES</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Computer Modeling in Engineering &amp; Sciences</div><div class="jt-pub">Tech Science Press</div></div>
-<div class="jt v1"><div class="jt-top"><span class="jt-ab">FSC</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Frontiers in Sustainable Cities</div><div class="jt-pub">Frontiers</div></div>
-<div class="jt v2"><div class="jt-top"><span class="jt-ab">CMC</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Computers, Materials &amp; Continua</div><div class="jt-pub">Tech Science Press</div></div>
-<div class="jt v3"><div class="jt-top"><span class="jt-ab">JTTS</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Journal of Transformative Technologies and Sustainable Development</div><div class="jt-pub">Springer Nature</div></div>
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">ECM</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Energy Conversion and Management: X</div><div class="jt-pub">Elsevier</div></div>
-<div class="jt v1"><div class="jt-top"><span class="jt-ab">FT</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Future Transportation</div><div class="jt-pub">MDPI</div></div>
-<div class="jt v2"><div class="jt-top"><span class="jt-ab">AJST</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">ASEAN Journal of Scientific and Technological Reports</div><div class="jt-pub">Prince of Songkla University</div></div>
-<div class="jt v3"><div class="jt-top"><span class="jt-ab">IJIE</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">International Journal of Integrated Engineering</div><div class="jt-pub">Penerbit UTHM</div></div>
-<div class="jt v0"><div class="jt-top"><span class="jt-ab">FPH</span><span class="jt-n">1<small>paper</small></span></div><div class="jt-name">Frontiers in Public Health</div><div class="jt-pub">Frontiers</div></div>
 </div>
 </div>
 </section>
@@ -463,11 +429,11 @@ section{padding:72px 0}
 <div class="head reveal">
 <div class="eyebrow">Publications</div>
 <h2 class="serif">Research output</h2>
-<p>52 publications: 30 journal articles, 4 accepted articles, 1 book chapter and 17 conference papers.</p>
+<p><span data-num="total">52</span> publications: <span data-num="journal" data-word="journal article">30 journal articles</span>, <span data-num="accepted" data-word="accepted article">4 accepted articles</span>, <span data-num="chapter" data-word="book chapter">1 book chapter</span> and <span data-num="conference" data-word="conference paper">17 conference papers</span>.</p>
 </div>
 <div class="ptools">
 <div class="seg" id="ftype">
-<button class="on" data-f="all">All</button><button data-f="journal">Journal (30)</button><button data-f="accepted">Accepted (4)</button><button data-f="chapter">Chapter (1)</button><button data-f="conference">Conference (17)</button>
+<button class="on" data-f="all">All</button><button data-f="journal">Journal (<span data-num="journal">30</span>)</button><button data-f="accepted">Accepted (<span data-num="accepted">4</span>)</button><button data-f="chapter">Chapter (<span data-num="chapter">1</span>)</button><button data-f="conference">Conference (<span data-num="conference">17</span>)</button>
 </div>
 </div>
 <div class="ptools">
@@ -547,7 +513,7 @@ section{padding:72px 0}
 <div>
 <h3 class="serif">Mahbub Hassan</h3>
 <div class="role">Founder and Principal Researcher</div>
-<p>Mahbub Hassan is a transportation engineering researcher at Chulalongkorn University, Thailand, and a part time Research Assistant at the Chulalongkorn University Transportation Institute (CUTI). His work applies AI, explainable machine learning and large language models to road safety, travel behavior, public transport and sustainable mobility. He founded the lab in September 2023 and has mentored more than 30 students through study design, data analysis and publication. So far, he has published 30 journal articles, 17 conference papers and one book chapter, with four more articles accepted.</p>
+<p>Mahbub Hassan is a transportation engineering researcher at Chulalongkorn University, Thailand, and a part time Research Assistant at the Chulalongkorn University Transportation Institute (CUTI). His work applies AI, explainable machine learning and large language models to road safety, travel behavior, public transport and sustainable mobility. He founded the lab in September 2023 and has mentored more than 30 students through study design, data analysis and publication. So far, he has published <span data-num="journal" data-word="journal article">30 journal articles</span>, <span data-num="conference" data-word="conference paper">17 conference papers</span> and <span data-num="chapter" data-word="book chapter">1 book chapter</span>. Also accepted: <span data-num="accepted" data-word="article">4 articles</span>.</p>
 <div class="links">
 <a href="https://orcid.org/0009-0006-1956-8159" target="_blank" rel="noopener">ORCID</a>
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
@@ -570,7 +536,7 @@ section{padding:72px 0}
 <div class="wrap">
 <div class="head reveal">
 <div class="eyebrow">Collaboration network</div>
-<h2 class="serif">27 institutions in 11 countries</h2>
+<h2 class="serif"><span data-num="institutions">27</span> institutions in <span data-num="countries">11</span> countries</h2>
 <p>Lab members have published with researchers at these universities.</p>
 </div>
 <div class="netmap reveal" id="netmap"></div>
@@ -686,7 +652,7 @@ lb.querySelector('.x').onclick=hide;lb.querySelector('.pv').onclick=e=>{e.stopPr
 lb.addEventListener('click',e=>{if(e.target===lb)hide()});
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(fi-1);if(e.key==='ArrowRight')show(fi+1)});
 // journal covers: a small one beside each paper, large ones on the shelf
-$$('#publist .pub').forEach(p=>{const j=JournalCovers.find(p.querySelector('.ve').textContent);p.dataset.j=JournalCovers.plain(j.name);p.querySelector('.pmeta').insertAdjacentHTML('afterbegin','<span class="pcover">'+JournalCovers.html(j,{mini:true})+'</span>')});
+$$('#publist .pub').forEach(p=>{const j=JournalCovers.find(p.querySelector('.ve').textContent);p.journal=JournalCovers.isJournal(j.name)?j.name:p.querySelector('.ve').textContent.split(/,\s*\d|\.\s*$/)[0].trim();p.dataset.j=JournalCovers.plain(p.journal);p.querySelector('.pmeta').insertAdjacentHTML('afterbegin','<span class="pcover">'+JournalCovers.html(j,{mini:true})+'</span>')});
 $$('#publist .pub').forEach(p=>{const t=s=>p.querySelector(s).textContent.replace(/\s+/g,' ').trim(),h=p.querySelector('h4').cloneNode(true);h.querySelectorAll('.badge').forEach(b=>b.remove());const d=p.querySelector('a.doi');
 const c=t('.au').replace(/\.$/,'.')+' ('+t('.yr')+'). '+h.textContent.trim()+'. '+t('.ve')+(d&&/doi\.org/.test(d.href)?' '+decodeURI(d.href):'');
 const b=document.createElement('button');b.type='button';b.className='cite-btn';b.dataset.cite=c;b.textContent='Copy citation';b.setAttribute('aria-label','Copy citation: '+h.textContent.trim());p.querySelector('.pbody').append(b)});
@@ -703,7 +669,12 @@ $('#jsub').textContent=sub;$('#jbody').textContent=body;$('#jcopy').dataset.cite
 $('#jsend').href='mailto:mahbub.hassan@ieee.org?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body.replace(/\n/g,'\r\n'))}
 jf.addEventListener('change',joinMail);jf.addEventListener('submit',e=>e.preventDefault());joinMail();
 const shelf=$('.jgrid');shelf.classList.add('shelf');
-shelf.innerHTML=$$('.jgrid .jt').map(t=>{const name=t.querySelector('.jt-name').textContent,c=+t.querySelector('.jt-n').firstChild.data,j=JournalCovers.find(name);return '<button type="button" aria-label="'+name.replace(/&/g,'&amp;')+', show '+c+(c===1?' paper':' papers')+'" data-j="'+name.replace(/&/g,'&amp;')+'">'+JournalCovers.html(j)+'<span class="shelf-count">'+c+(c===1?' paper':' papers')+'</span></button>'}).join('');
+const journals={};$$('#publist .pub').forEach(p=>{if(p.dataset.t==='journal'||p.dataset.t==='accepted')journals[p.journal]=(journals[p.journal]||0)+1});
+shelf.innerHTML=Object.keys(journals).sort((a,b)=>journals[b]-journals[a]||a.localeCompare(b)).map(name=>{const c=journals[name]+(journals[name]===1?' paper':' papers'),safe=name.replace(/&/g,'&amp;').replace(/"/g,'&quot;');return '<button type="button" aria-label="'+safe+', show '+c+'" data-j="'+safe+'">'+JournalCovers.html(JournalCovers.find(name))+'<span class="shelf-count">'+c+'</span></button>'}).join('');
+// every number marked data-num is counted here from the lists on this page, so add a paper to #publist and nothing else
+const num={total:$$('#publist .pub').length,titles:Object.keys(journals).length,countries:$$('.country').length,institutions:$$('.country li').length};
+['journal','accepted','chapter','conference'].forEach(t=>num[t]=$$('#publist .pub[data-t='+t+']').length);num.journals=num.journal+num.accepted;
+$$('[data-num]').forEach(e=>{const n=num[e.dataset.num],w=e.dataset.word;if('n' in e.dataset)e.dataset.n=n;else e.textContent=n+(w?' '+w+(n===1?'':'s'):'')});
 shelf.insertAdjacentHTML('afterend','<p class="shelf-note">Choose a cover to see our papers in that journal. Original covers and logos belong to their publishers. The other covers are drawn for this website.</p>');
 shelf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#ftype button').click();$('#ftopic button').click();$('#psearch').value=b.dataset.j;q=JournalCovers.plain(b.dataset.j);applyP();$('#publications').scrollIntoView();$('#psearch').focus({preventScroll:true})});
 // publications
