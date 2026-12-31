@@ -1,0 +1,29 @@
+# Once a day, copies the shared publication list into index.html as the built-in copy.
+# Nothing is saved when the list has not changed.
+name: Refresh saved papers
+on:
+  schedule:
+    - cron: '17 20 * * *' # 03:17 in Bangkok
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: refresh-saved-papers
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node refresh-backup.js
+      - name: Save and publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- index.html; then echo "The saved copy is already up to date."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the saved copy of the papers" -- index.html
+          git push
+          # a push made by a workflow does not start a Pages build by itself
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
