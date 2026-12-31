@@ -130,7 +130,7 @@ section{padding:100px 0}
 .jwrap{background:var(--navy2);color:#fff;position:relative;overflow:hidden}
 .jwrap:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 100% 0,rgba(249,115,22,.22),transparent 60%)}
 .jwrap .wrap{position:relative}
-.jwrap .eyebrow{color:var(--orange2)}.jwrap .head h2{color:#fff}.jwrap .head p{color:#b9c6d8}
+.jwrap .eyebrow{color:var(--orange2)}.jwrap .head h2{color:#fff}.jwrap .head p{color:#b9c6d8}.travel-choice .head p a{color:#ffb36b;text-decoration:underline;text-underline-offset:3px}
 .jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
 /* publications */
 .ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
@@ -298,6 +298,7 @@ section{padding:72px 0}
 @media(max-width:700px){.netmap{padding:10px;margin-inline:-8px}.nm-label{font-size:24px;stroke-width:6px;display:none}.is-home .nm-label,.nm-node.is-lit .nm-label{display:block}}
 </style>
 <link rel="stylesheet" href="family.css?v=20261231">
+<link rel="stylesheet" href="choice-city.css?v=20261231">
 <link rel="stylesheet" href="journal-covers.css?v=20261231g">
 </head>
 <body>
@@ -391,6 +392,17 @@ section{padding:72px 0}
 <figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-09.webp" data-title="Explaining individual predictions" data-text="SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-09-thumb.webp" alt="Explaining individual predictions. SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles."></div><figcaption><span class="ftag">Explainable AI</span><b>Explaining individual predictions</b><span>SHAP decision paths for low, median and high cases, and a heatmap ordered by clustering of SHAP profiles.</span></figcaption></figure>
 <figure class="fig" data-full="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-10.webp" data-title="Dependence, interactions and subgroups" data-text="SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models."><div class="fimg"><img loading="lazy" src="https://mahbubchula.github.io/mahbub/assets/images/research/showcase/figure-10-thumb.webp" alt="Dependence, interactions and subgroups. SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models."></div><figcaption><span class="ftag">Explainable AI</span><b>Dependence, interactions and subgroups</b><span>SHAP dependence curves, interaction values, mean SHAP by subgroup, and linear versus boosted models.</span></figcaption></figure>
 </div>
+</div>
+</section>
+
+<section class="jwrap travel-choice" id="travel-choice">
+<div class="wrap">
+<div class="head reveal">
+<div class="eyebrow">Try it yourself</div>
+<h2 class="serif">What would make you leave the car at home?</h2>
+<p>Everyone in this small city must choose: car, bus or metro. Change the prices, the buses or the metro, and watch people choose again. Then see why they switched. We use the same idea, explainable AI, in <a href="https://doi.org/10.1038/s41598-026-56550-1" target="_blank" rel="noopener">our work on how people choose to travel</a>.</p>
+</div>
+<div data-choice-city="lab"></div>
 </div>
 </section>
 
@@ -699,6 +711,8 @@ const papersNow=$('#publist').innerHTML;build();
 fetch($('#publist').dataset.source).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{const t=document.createElement('div');t.innerHTML=LabPapers.html(d);if(!t.children.length||papersNow.includes(t.innerHTML))return;$('#publist').innerHTML=t.innerHTML;build()}).catch(e=>console.warn('Shared publication list not reached, so the built-in copy is shown.',e.message));
 </script>
 <script src="flow-road.js?v=20261231"></script>
+<script src="choice-model.js?v=20261231"></script>
+<script src="choice-city.js?v=20261231b"></script>
 <script src="network-map.js?v=20261231"></script>
 <script src="motion.js?v=20261231"></script>
 <script src="cite.js?v=20261231h"></script>
