@@ -203,15 +203,30 @@ section{padding:100px 0}
 .country li{display:flex;align-items:center;gap:12px;font-size:.92rem}
 .mono{flex:0 0 42px;height:42px;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.74rem}
 .country li:nth-child(even) .mono{background:var(--orange)}
-/* join + footer */
-.join{background:linear-gradient(120deg,var(--orange),#ff9d45);color:var(--navy2);border-radius:28px;padding:60px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;overflow:hidden}
-.join:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:40px solid rgba(255,255,255,.15)}
-.join h2{margin:0 0 12px;font-size:2.3rem;line-height:1.15}
-.join p{margin:0;color:var(--navy)}
-.join ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.join li:before{content:"\2713";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.25);margin-right:10px;font-size:.75rem}
-.join .btn{background:var(--navy);color:#fff;position:relative;z-index:1}
-.join .btn:hover{background:#fff;color:var(--head)}
+/* join us */
+.nav ul a.cta.act,.dark .nav ul a.cta.act{background:var(--orange);color:#061830!important}
+.jn-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.jn-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:34px}
+.jn-card h3,.jn-apply h3{margin:0 0 20px;font:700 1.45rem/1.2 Fraunces,Georgia,serif}.jn-card h3{color:var(--head)}
+.jn-who{margin:0}.jn-who dt{font-weight:800;color:var(--head)}.jn-who dd{margin:4px 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line);color:var(--body2)}
+.jn-proof{margin:0;color:var(--body2)}.jn-proof b{font:700 2.1rem/1 Fraunces,Georgia,serif;color:var(--accent);margin-right:8px;vertical-align:-3px}
+.jn-road{position:relative;margin:0;padding:0;list-style:none;counter-reset:s}
+.jn-road:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:36px;border-radius:18px;background:repeating-linear-gradient(180deg,#ff9d45 0 10px,transparent 10px 22px) center/3px 100% no-repeat,#0b2545}
+.jn-road li{position:relative;counter-increment:s;padding:6px 0 18px 58px;color:var(--body2)}.jn-road li:last-child{padding-bottom:6px}
+.jn-road li:before{content:counter(s);position:absolute;left:3px;top:6px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#ff9d45;color:#061830;font-weight:800;font-size:.9rem}
+.jn-road b{display:block;color:var(--head)}.dark .jn-road:before{background-color:#1b3f6e}
+.jn-apply{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:40px;border-radius:28px;background:linear-gradient(120deg,var(--orange),#ff9d45);color:#061830}
+.jn-apply p{margin:0 0 20px}.jn-apply fieldset{margin:0 0 20px;padding:0;border:0;min-width:0}.jn-apply legend{padding:0;margin-bottom:10px;font-weight:800}
+.jn-apply label{display:inline-block;margin:0 8px 8px 0;position:relative;cursor:pointer}.jn-apply input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
+.jn-apply label span{display:block;padding:9px 15px;border:1.5px solid #061830;border-radius:999px;font-weight:700;font-size:.92rem;transition:background .2s,color .2s}
+.jn-apply input:checked+span{background:#0b2545;color:#fff}.jn-apply input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.jn-mail{padding:24px;border-radius:18px;background:#fff;color:#16202e;box-shadow:0 20px 44px rgba(6,24,48,.22)}
+.jn-line{display:flex;gap:12px;padding:0 0 10px;margin-bottom:10px;border-bottom:1px solid #e6eaf0;font-size:.92rem;overflow-wrap:anywhere}.jn-line span{flex:0 0 58px;color:#5d6b7e}
+.jn-body{min-height:232px;white-space:pre-line;font-size:.95rem;line-height:1.6}
+.jn-act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}.jn-act .btn{background:#0b2545;color:#fff}.jn-act .btn:hover{background:#13315c;color:#fff}.jn-act .cite-btn{padding:11px 18px;font-size:.88rem}
+.jn-apply .jn-note{margin:14px 0 0;font-size:.82rem;color:#5d6b7e}
+@media(max-width:900px){.jn-grid,.jn-apply{grid-template-columns:1fr}}@media(max-width:560px){.jn-card,.jn-apply{padding:24px}.jn-mail{padding:18px}}
+/* footer */
 footer{background:var(--navy2);color:#9fb0c8;padding:64px 0 28px;font-size:.92rem;margin-top:100px}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
 footer img{height:52px;margin-bottom:16px}
@@ -224,7 +239,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-t
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:980px){
-.hero .wrap,.two,.join,.pi{grid-template-columns:1fr}
+.hero .wrap,.two,.pi{grid-template-columns:1fr}
 .showcase{max-width:520px;margin:20px auto 0}
 .stats .grid{grid-template-columns:repeat(3,1fr)}.stat:nth-child(3){border-right:0}.stat:nth-child(-n+3){border-bottom:1px solid var(--line)}
 .cards{grid-template-columns:1fr 1fr}.teamgrid{grid-template-columns:1fr 1fr}
@@ -240,7 +255,7 @@ footer .cols{grid-template-columns:1fr}
 .cards,.pillars,.teamgrid{grid-template-columns:1fr}
 .stats .grid{grid-template-columns:1fr 1fr}.stat{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
 .pub{grid-template-columns:1fr;gap:10px}.pmeta{flex-direction:row;align-items:center}.doi{justify-self:start}
-.join{padding:34px}.join h2{font-size:1.8rem}section{padding:72px 0}
+section{padding:72px 0}
 .f1,.f2{display:none}.frame{transform:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
@@ -575,23 +590,43 @@ footer .cols{grid-template-columns:1fr}
 </div>
 </section>
 
-<section id="join" style="padding:0">
+<section id="join">
 <div class="wrap">
-<div class="join reveal">
+<div class="head c reveal">
+<div class="eyebrow">Join us</div>
+<h2 class="serif">Learn research by doing it</h2>
+<p>We work mostly online. You will work on real studies and coauthor papers.</p>
+</div>
+<div class="jn-grid">
+<div class="jn-card reveal">
+<h3>Who can apply</h3>
+<dl class="jn-who">
+<dt>Undergraduate students</dt><dd>You want a real path into research. We especially support students from Bangladesh.</dd>
+<dt>Graduate students</dt><dd>You are interested in AI, road safety, travel behaviour or sustainable mobility.</dd>
+<dt>Universities and agencies</dt><dd>You have a joint study, a survey or data to share.</dd>
+</dl>
+<p class="jn-proof"><b>30+</b> students mentored so far</p>
+</div>
+<div class="jn-card reveal">
+<h3>What you will do</h3>
+<ol class="jn-road"><li><b>Choose a question</b><span>Pick a transport problem that matters to you.</span></li><li><b>Design the study</b><span>Plan the survey, experiment, simulation or data work.</span></li><li><b>Collect the data</b><span>Run a survey, or prepare crash, transit or traffic data.</span></li><li><b>Analyse it</b><span>Use statistics, machine learning, explainable AI or simulation.</span></li><li><b>Write and publish</b><span>Coauthor the paper, from first draft to journal or conference.</span></li></ol>
+</div>
+</div>
+<form class="jn-apply reveal" id="joinform">
 <div>
-<h2 class="serif">Join or collaborate with us</h2>
-<p>We welcome motivated students and research partners. You will work on real studies and coauthor papers.</p>
-<ul>
-<li>Student research positions (online)</li>
-<li>Joint studies with universities and agencies</li>
-<li>Data sharing and survey partnerships</li>
-</ul>
+<h3>How to apply</h3>
+<p>Answer two questions and we will prepare your email. Add your details, then send it.</p>
+<fieldset><legend>1. I am</legend><label><input type="radio" name="jr" value="undergraduate" checked><span>an undergraduate student</span></label><label><input type="radio" name="jr" value="graduate"><span>a graduate student</span></label><label><input type="radio" name="jr" value="partner"><span>a research partner</span></label></fieldset>
+<fieldset><legend>2. I am interested in</legend><label><input type="radio" name="jt" value="road safety" checked><span>Road safety</span></label><label><input type="radio" name="jt" value="AI and intelligent transportation systems"><span>AI and ITS</span></label><label><input type="radio" name="jt" value="public transport"><span>Public transport</span></label><label><input type="radio" name="jt" value="travel behaviour"><span>Travel behaviour</span></label><label><input type="radio" name="jt" value="energy and electric vehicles"><span>Energy and EVs</span></label></fieldset>
 </div>
-<div style="text-align:center;position:relative;z-index:1">
-<a class="btn" href="mailto:mahbub.hassan@ieee.org?subject=Joining%20B'deshi%20Emerging%20Research%20Lab">Email the lab &rarr;</a>
-<p style="margin-top:14px;font-size:.9rem">Send a short note about your interests and background.</p>
+<div class="jn-mail">
+<div class="jn-line"><span>To</span>mahbub.hassan@ieee.org</div>
+<div class="jn-line"><span>Subject</span><b id="jsub">Joining B'deshi Emerging Research Lab</b></div>
+<div class="jn-body" id="jbody" aria-live="polite">Tell us about your interests and background.</div>
+<div class="jn-act"><a class="btn" id="jsend" href="mailto:mahbub.hassan@ieee.org?subject=Joining%20B'deshi%20Emerging%20Research%20Lab">Open in my email &rarr;</a><button type="button" class="cite-btn" id="jcopy" data-cite="mahbub.hassan@ieee.org">Copy the text</button></div>
+<p class="jn-note">This website does not save anything you choose here.</p>
 </div>
-</div>
+</form>
 </div>
 </section>
 
@@ -659,6 +694,14 @@ const b=document.createElement('button');b.type='button';b.className='cite-btn';
 $$('#research .card').forEach(card=>{const f={'AI and large language models':'ai','Road safety':'safety','Public transport':'transit','Intelligent transportation systems':'ai','Energy and sustainable mobility':'energy'}[card.querySelector('h3').textContent.trim()];if(!f)return;
 const n=$$('#publist .pub').filter(p=>p.dataset.c.split(' ').includes(f)).length,b=document.createElement('button');b.type='button';b.className='topic-go';b.textContent='See '+n+' papers';b.setAttribute('aria-label','See '+n+' papers on '+$('#ftopic [data-f='+f+']').textContent);
 b.addEventListener('click',()=>{$('#ftype button').click();$('#psearch').value='';q='';const t=$('#ftopic [data-f='+f+']');t.click();$('#publications').scrollIntoView();t.focus({preventScroll:true})});card.append(b)});
+// join us: write the visitor's email from two choices; nothing is stored
+const jf=$('#joinform');function joinMail(){const v=n=>jf.querySelector('[name='+n+']:checked').value,r=v('jr'),t=v('jt'),lab="B'deshi Emerging Research Lab",pa=r==='partner';
+const sub=pa?'Joint research on '+t:'Joining '+lab+': '+t;
+const body=pa?'Hello,\n\nI would like to work with '+lab+' on '+t+'.\n\nMy organisation: \nThe problem or idea: \nData or survey we could share: \n\nThank you,\n'
+:'Hello,\n\nI am '+(r==='graduate'?'a graduate':'an undergraduate')+' student and I would like to join '+lab+'. I am interested in '+t+'.\n\nMy university and degree: \nMy background and skills: \nWhy this topic interests me: \n\nThank you,\n';
+$('#jsub').textContent=sub;$('#jbody').textContent=body;$('#jcopy').dataset.cite=body;
+$('#jsend').href='mailto:mahbub.hassan@ieee.org?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body.replace(/\n/g,'\r\n'))}
+jf.addEventListener('change',joinMail);jf.addEventListener('submit',e=>e.preventDefault());joinMail();
 const shelf=$('.jgrid');shelf.classList.add('shelf');
 shelf.innerHTML=$$('.jgrid .jt').map(t=>{const name=t.querySelector('.jt-name').textContent,c=+t.querySelector('.jt-n').firstChild.data,j=JournalCovers.find(name);return '<button type="button" aria-label="'+name.replace(/&/g,'&amp;')+', show '+c+(c===1?' paper':' papers')+'" data-j="'+name.replace(/&/g,'&amp;')+'">'+JournalCovers.html(j)+'<span class="shelf-count">'+c+(c===1?' paper':' papers')+'</span></button>'}).join('');
 shelf.insertAdjacentHTML('afterend','<p class="shelf-note">Choose a cover to see our papers in that journal. Original covers and logos belong to their publishers. The other covers are drawn for this website.</p>');
@@ -679,6 +722,6 @@ applyP();
 <script src="flow-road.js?v=20261231"></script>
 <script src="network-map.js?v=20261231"></script>
 <script src="motion.js?v=20261231"></script>
-<script src="cite.js?v=20261231"></script>
+<script src="cite.js?v=20261231h"></script>
 </body>
 </html>
